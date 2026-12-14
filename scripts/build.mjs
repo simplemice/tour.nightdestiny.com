@@ -201,10 +201,13 @@ function page({ pathname, title, description, active = '', body, image = '', cru
   const og = ogUrl(image || site.shareImage);
   const desc = clip(description || site.defaultDescription);
   const ga = /^G-[A-Z0-9]+$/.test(site.gaMeasurementId || '') ? `\n<script async src="https://www.googletagmanager.com/gtag/js?id=${site.gaMeasurementId}"></script>\n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());if(location.hostname==='${new URL(SITE).hostname}'){gtag('config','${site.gaMeasurementId}')}</script>` : '';
+  // Google Tag Manager, standard container snippet; runs on the real domain only, so local tests are not counted
+  const gtmOn = /^GTM-[A-Z0-9]+$/.test(site.gtmId || '');
+  const gtm = gtmOn ? `\n<script>if(location.hostname==='${new URL(SITE).hostname}'){(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','${site.gtmId}')}</script>` : '';
   const html = `<!DOCTYPE html>
 <html lang="${LANG.code}">
 <head>
-<meta charset="UTF-8">
+<meta charset="UTF-8">${gtm}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
@@ -229,7 +232,7 @@ ${alternates}
 <link rel="stylesheet" href="/assets/css/site.css?v=${hash('assets/css/site.css')}">${ga}
 ${graph.length ? jsonLd({ '@context': 'https://schema.org', '@graph': graph }) : ''}
 </head>
-<body>
+<body>${gtmOn ? `\n<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${site.gtmId}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>` : ''}
 <a class="skip" href="#main">${t.skip}</a>
 ${DRAFTS ? '<p class="demo-bar">PREVIEW with drafts and demonstration content. Not the live site.</p>' : ''}
 <header class="header">

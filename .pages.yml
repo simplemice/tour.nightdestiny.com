@@ -396,6 +396,7 @@ content:
       - { name: defaultDescription, label: "Default description", type: text, required: true }
       - { name: shareImage, label: "Default social sharing image", type: image, options: { path: assets/images/photos, extensions: [jpg, jpeg, png, webp] } }
       - { name: gaMeasurementId, label: "Google Analytics ID (empty = off)", type: string }
+      - { name: gtmId, label: "Google Tag Manager ID (empty = off)", type: string }
       - name: ru
         label: Russian translation (empty field = English is shown)
         type: object
