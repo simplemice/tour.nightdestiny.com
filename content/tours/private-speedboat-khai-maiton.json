@@ -1,0 +1,86 @@
+{
+  "uid": "NDY-019",
+  "name": "Private Speedboat to Khai and Maiton",
+  "slug": "private-speedboat-khai-maiton",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 31,
+  "category": "Private boat trip",
+  "tripType": "private",
+  "durationTypes": [
+    "half-day",
+    "full-day"
+  ],
+  "mainImage": "/assets/images/photos/partner-royalphuketmarina-070.jpg",
+  "mainImageAlt": "Speedboat off a sandy beach",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/partner-tigermarinecharter-019.jpg",
+      "alt": "Speedboat off a sandy beach"
+    },
+    {
+      "src": "/assets/images/photos/partner-yacht-rental-phuket-009.jpg",
+      "alt": "Speedboat off a sandy beach"
+    }
+  ],
+  "shortDescription": "Island hopping on your own speedboat, with short crossings and stops chosen on the day.",
+  "description": "A private speedboat covers short hops quickly, so more of the day is spent off the boat. The Khai islands give sandy bars and shallow reefs; Maiton, a private island, is mostly enjoyed from the water.\n\nYour captain orders the stops to avoid the busiest hours where possible.",
+  "duration": "",
+  "destinations": [
+    "khai-islands",
+    "maiton-island"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Depart from an east-coast pier",
+    "Khai islands: swim and beach",
+    "Maiton: snorkel from the boat",
+    "Return"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "The boat is offered for your date from a partner fleet; you see its photos, specification and terms before you confirm.",
+    "The route can change with sea conditions, tide and weather.",
+    "Landing on Maiton is restricted; a visit is normally a stop from the boat unless access is arranged."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 21000,
+  "pricingType": "per-boat",
+  "currency": "THB",
+  "priceNote": "Private speedboat, half or full day.",
+  "priceStatus": "average",
+  "seoTitle": "Private Speedboat Charter Phuket | NightDestiny",
+  "metaDescription": "Private speedboat island hopping from Phuket to Khai and Maiton: your own boat, snorkelling stops, price per boat.",
+  "illustrativePhotos": true,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://phuket-yacht-tour.com/en/speedboat-888/ (Maiton 13,000/15,000; Khai 15,000/17,000; up to 8 guests) Average price (2026-12-14) from: https://phuket-yacht-tour.com/en/speedboat-888/ (13,000–15,000); https://tigermarinecharter.com/limpopo-28ft-axopar-tee-top-speedboat/ (half day 21,000); https://bookphukettours.com/phuket-private-speedboat/ (25,695)",
+  "ru": {
+    "name": "Частный спидбот: острова Кай и Майтон",
+    "shortDescription": "Прыжки по островам на собственном катере: короткие переходы и остановки на ваш выбор.",
+    "description": "Частный спидбот быстро проходит короткие отрезки, поэтому больше времени вы проводите не в пути. На островах Кай — песчаные косы и мелкие рифы; Майтон — частный остров, им чаще любуются с воды.\n\nКапитан по возможности строит порядок остановок так, чтобы избежать самых людных часов.",
+    "seoTitle": "Аренда спидбота на Пхукете | NightDestiny",
+    "metaDescription": "Частный спидбот с Пхукета на острова Кай и Майтон: своя лодка, снорклинг, цена за катер.",
+    "important": [
+      "Лодку на вашу дату подбираем у партнёров; фото, характеристики и условия вы увидите до подтверждения.",
+      "Маршрут может меняться из-за состояния моря, прилива и погоды.",
+      "Высадка на Майтон ограничена: обычно это остановка с лодки, если доступ не согласован отдельно."
+    ],
+    "itinerary": [
+      "Выход с причала на восточном побережье",
+      "Острова Кай: купание и пляж",
+      "Майтон: снорклинг с лодки",
+      "Возвращение"
+    ],
+    "priceNote": "Частный спидбот, полдня или день.",
+    "meetingPoint": "",
+    "mainImageAlt": "Спидбот у песчаного пляжа"
+  },
+  "guests": 8
+}

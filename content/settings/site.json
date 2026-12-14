@@ -1,0 +1,33 @@
+{
+  "siteName": "NightDestiny Yachts & Tours",
+  "shortName": "NightDestiny",
+  "tagline": "Yacht Charter, Tours & Excursions",
+  "siteUrl": "https://tour.nightdestiny.com",
+  "whatsappNumber": "66942654121",
+  "phoneDisplay": "+66 94 265 4121",
+  "email": "info@nightdestiny.com",
+  "address": "Patong, Phuket, Thailand",
+  "openingHours": "Daily 09:00–22:00",
+  "languages": "English, Russian",
+  "mapUrl": "https://maps.app.goo.gl/7pz8usEDSfAnvkVb8",
+  "social": {
+    "instagram": "https://www.instagram.com/simplemice_",
+    "youtube": "https://www.youtube.com/@simplemice",
+    "x": "https://x.com/4921780a5b7649"
+  },
+  "logo": "/assets/icons/logo.png",
+  "footerText": "Private yacht and boat trips, plus excursions and island tours with local guides around Phuket.",
+  "defaultTitle": "Yacht Charter, Tours & Excursions in Phuket",
+  "defaultDescription": "Private yacht and boat trips, island tours and excursions with local guides around Phuket. Send your dates and group size and request availability.",
+  "shareImage": "/assets/images/photos/longtail-boats-limestone-cliffs.jpg",
+  "gaMeasurementId": "",
+  "ru": {
+    "tagline": "Яхты, туры и экскурсии",
+    "address": "Патонг, Пхукет, Таиланд",
+    "openingHours": "Ежедневно 09:00–22:00",
+    "languages": "английский, русский",
+    "footerText": "Частные прогулки на яхтах и катерах, экскурсии и туры по островам с местными гидами на Пхукете.",
+    "defaultTitle": "Аренда яхт, туры и экскурсии на Пхукете",
+    "defaultDescription": "Частные прогулки на яхтах и катерах, туры по островам и экскурсии с местными гидами на Пхукете. Напишите даты и размер группы и узнайте о свободных вариантах."
+  }
+}

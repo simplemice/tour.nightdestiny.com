@@ -1,0 +1,139 @@
+{
+  "heroTitle": "Yacht Charter, Tours & Excursions in Phuket",
+  "heroText": "Private yacht and boat trips, plus excursions and island tours with local guides around Phuket. Choose your experience, tell us your dates and group size, and we will arrange the details for you.",
+  "heroImage": "/assets/images/photos/longtail-boats-limestone-cliffs.jpg",
+  "heroImageAlt": "Longtail boats moored between limestone cliffs in southern Thailand",
+  "seoTitle": "Yacht Charter Phuket, Island Tours & Excursions | NightDestiny",
+  "metaDescription": "Private yacht, catamaran and speedboat charters in Phuket, plus island tours to Phi Phi, Phang Nga Bay, Racha and Similan. Request on WhatsApp.",
+  "why": [
+    {
+      "title": "Private for your group",
+      "text": "Yacht and boat charters are arranged for your group only, on the dates you ask for."
+    },
+    {
+      "title": "Local team in Phuket",
+      "text": "We are based in Patong and arrange trips with local guides around the island and the Andaman Sea."
+    },
+    {
+      "title": "One direct contact",
+      "text": "You write to one person on WhatsApp, in English or Russian, every day 09:00–22:00."
+    },
+    {
+      "title": "Clear before you book",
+      "text": "Options, price and what is included are confirmed for your dates before anything is booked."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose an experience",
+      "text": "Pick a destination or trip, or just describe the day you want."
+    },
+    {
+      "title": "Send your request",
+      "text": "Dates, group size, where you are staying and anything special."
+    },
+    {
+      "title": "Get options and a price",
+      "text": "We check availability and reply with what is possible."
+    },
+    {
+      "title": "Confirm your trip",
+      "text": "Once you agree, we confirm the meeting point, time and payment terms."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is my booking confirmed when I send the form?",
+      "answer": "No. The form sends a request. We check availability for your dates and reply with options and a price. Nothing is booked until we confirm it with you."
+    },
+    {
+      "question": "Do I pay on this website?",
+      "answer": "No. The website takes no payments. Payment terms are agreed with you when the trip is confirmed."
+    },
+    {
+      "question": "How much does a yacht charter or tour cost?",
+      "answer": "It depends on the boat or trip, the date, the route and the number of guests. Where a price is not listed, send a request and we quote for your dates. Prices are in Thai baht."
+    },
+    {
+      "question": "Is the price per person or for the whole boat?",
+      "answer": "Every listed price says which it is. A private charter is normally priced for the boat and your group; a guided tour can be priced per person or per group."
+    },
+    {
+      "question": "What happens if the weather is bad or an island is closed?",
+      "answer": "Sea conditions and national park closures can change a plan. Ask us before your date about the options for changing the route or day; the terms are confirmed with your booking."
+    },
+    {
+      "question": "Which languages can I write in?",
+      "answer": "English or Russian, every day 09:00–22:00 Phuket time."
+    }
+  ],
+  "ru": {
+    "heroTitle": "Аренда яхт, туры и экскурсии на Пхукете",
+    "heroText": "Частные прогулки на яхтах и катерах, экскурсии и туры по островам с местными гидами на Пхукете. Выберите впечатление, сообщите даты и размер группы, а мы организуем всё остальное.",
+    "heroImageAlt": "Лонгтейлы у известняковых скал на юге Таиланда",
+    "seoTitle": "Аренда яхт на Пхукете и туры по островам | NightDestiny",
+    "metaDescription": "Аренда яхт, катамаранов и спидботов на Пхукете, туры на Пхи-Пхи, в залив Пханг Нга, на Рачу и Симиланы. Напишите нам в WhatsApp.",
+    "why": [
+      {
+        "title": "Только ваша компания",
+        "text": "Яхту или катер мы организуем только для вашей группы на нужные вам даты."
+      },
+      {
+        "title": "Местная команда на Пхукете",
+        "text": "Мы находимся в Патонге и организуем поездки с местными гидами по острову и Андаманскому морю."
+      },
+      {
+        "title": "Один человек на связи",
+        "text": "Вы пишете напрямую в WhatsApp на русском или английском, ежедневно 09:00–22:00."
+      },
+      {
+        "title": "Всё ясно до бронирования",
+        "text": "Варианты, цена и что включено подтверждаются на ваши даты до бронирования."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Выберите впечатление",
+        "text": "Выберите направление или программу либо просто опишите, какой день вам нужен."
+      },
+      {
+        "title": "Отправьте запрос",
+        "text": "Даты, размер группы, где вы живёте и особые пожелания."
+      },
+      {
+        "title": "Получите варианты и цену",
+        "text": "Мы проверяем, что свободно, и сообщаем, что возможно."
+      },
+      {
+        "title": "Подтвердите поездку",
+        "text": "После вашего согласия мы подтверждаем место встречи, время и порядок оплаты."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Отправка формы означает, что бронь подтверждена?",
+        "answer": "Нет. Форма отправляет запрос. Мы проверяем, что доступно на ваши даты, и отвечаем с вариантами и ценой. Ничего не забронировано, пока мы это не подтвердили."
+      },
+      {
+        "question": "Нужно ли платить на сайте?",
+        "answer": "Нет. Сайт не принимает оплату. Порядок оплаты согласуется с вами при подтверждении поездки."
+      },
+      {
+        "question": "Сколько стоит аренда яхты или тур?",
+        "answer": "Цена зависит от судна или программы, даты, маршрута и количества гостей. Если цена не указана, отправьте запрос, и мы посчитаем на ваши даты. Цены указываются в тайских батах."
+      },
+      {
+        "question": "Цена за человека или за всю лодку?",
+        "answer": "Рядом с каждой указанной ценой написано, за что она. Частный чартер обычно оценивается за лодку и вашу группу, экскурсия с гидом может считаться за человека или за группу."
+      },
+      {
+        "question": "Что будет при плохой погоде или закрытии острова?",
+        "answer": "Состояние моря и закрытие национальных парков могут изменить планы. Спросите заранее о вариантах смены маршрута или дня; условия подтверждаются вместе с бронированием."
+      },
+      {
+        "question": "На каком языке можно писать?",
+        "answer": "На русском или английском, ежедневно с 09:00 до 22:00 по времени Пхукета."
+      }
+    ]
+  }
+}

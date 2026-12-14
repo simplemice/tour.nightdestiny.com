@@ -1,0 +1,86 @@
+{
+  "uid": "NDY-015",
+  "name": "Power Catamaran Charter for Large Groups",
+  "slug": "private-power-catamaran-groups",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 21,
+  "category": "Power catamaran",
+  "tripType": "private",
+  "durationTypes": [
+    "half-day",
+    "full-day"
+  ],
+  "mainImage": "/assets/images/photos/partner-tigermarinecharter-024.jpg",
+  "mainImageAlt": "Large catamaran with a slide anchored in a bay",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/partner-tigermarinecharter-018.jpg",
+      "alt": "Large catamaran with a slide anchored in a bay"
+    },
+    {
+      "src": "/assets/images/photos/partner-tigermarinecharter-025.jpg",
+      "alt": "Large catamaran with a slide anchored in a bay"
+    }
+  ],
+  "shortDescription": "A roomy power catamaran for company days and big family gatherings around Coral and Maiton islands.",
+  "description": "A large power catamaran keeps a big group together on one stable deck. Some boats carry kayaks, paddleboards or a water slide, which keeps everyone busy at anchor.\n\nCoral and Maiton are close enough for a half day; a full day allows the Racha or Khai islands instead.",
+  "duration": "",
+  "destinations": [
+    "coral-island",
+    "maiton-island"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Board and welcome",
+    "Cruise to Coral Island",
+    "Water activities at anchor",
+    "Maiton side or scenic return"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "The boat is offered for your date from a partner fleet; you see its photos, specification and terms before you confirm.",
+    "Seas are usually calmer from November to April; in May to October some departures change or are cancelled.",
+    "National park fees may apply depending on the route; the quote states whether they are included."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 90000,
+  "pricingType": "per-boat",
+  "currency": "THB",
+  "priceNote": "Full day for a large group.",
+  "priceStatus": "average",
+  "seoTitle": "Catamaran Charter for Groups Phuket | NightDestiny",
+  "metaDescription": "Large power catamaran charter in Phuket for company and family groups: Coral and Maiton islands, half or full day.",
+  "illustrativePhotos": true,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://phuket-yacht-tour.com/en/flying-dolphins-3/ (power catamaran, 30 guests incl., up to 45; Visit Panwa pier) Average price (2026-12-14) from: https://phuket-yacht-tour.com/en/flying-dolphins-3/ (47,000); https://tigermarinecharter.com/shangani-70ft-luxury-catamaran/ (135,000)",
+  "ru": {
+    "name": "Моторный катамаран для больших компаний",
+    "shortDescription": "Просторный моторный катамаран для корпоративов и больших семей у островов Корал и Майтон.",
+    "description": "Большой моторный катамаран собирает всю компанию на одной устойчивой палубе. На некоторых есть каяки, сапы или водная горка, и на якоре никому не скучно.\n\nДо Корала и Майтона хватит полдня; за целый день можно дойти до островов Рача или Кай.",
+    "seoTitle": "Катамаран для группы на Пхукете | NightDestiny",
+    "metaDescription": "Большой моторный катамаран на Пхукете для корпоратива и семьи: острова Корал и Майтон, полдня или день.",
+    "important": [
+      "Лодку на вашу дату подбираем у партнёров; фото, характеристики и условия вы увидите до подтверждения.",
+      "С ноября по апрель море обычно спокойнее; с мая по октябрь часть выходов переносят или отменяют.",
+      "В зависимости от маршрута возможен сбор нацпарка; в расчёте указано, включён ли он."
+    ],
+    "itinerary": [
+      "Посадка и приветствие",
+      "Переход к Коралловому острову",
+      "Водные развлечения на якоре",
+      "Сторона Майтона или живописный путь обратно"
+    ],
+    "priceNote": "Целый день для большой компании.",
+    "meetingPoint": "",
+    "mainImageAlt": "Большой катамаран с горкой на якоре в бухте"
+  },
+  "guests": 30
+}

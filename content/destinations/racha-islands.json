@@ -1,0 +1,36 @@
+{
+  "name": "Racha Islands",
+  "slug": "racha-islands",
+  "status": "published",
+  "featured": false,
+  "order": 5,
+  "shortDescription": "Racha Yai and Racha Noi: white sand and clear water south of Phuket.",
+  "description": "The Racha (also called Raya) Islands lie south of Phuket. Racha Yai has white sand bays and granite shores; Racha Noi is smaller and visited mostly for diving and snorkelling.\n\nThe crossing is short enough for a relaxed day with plenty of time in the water.",
+  "activities": [
+    "Swimming from the beach on Racha Yai",
+    "Snorkelling",
+    "A day cruise with lunch stop"
+  ],
+  "location": "South of Phuket",
+  "seasonNote": "Sea conditions are usually rougher from May to October.",
+  "relatedYachts": [],
+  "relatedTours": [],
+  "seoTitle": "Racha Islands from Phuket: Beaches and Boat Trips",
+  "metaDescription": "Racha Yai and Racha Noi south of Phuket: beaches, snorkelling, sea conditions and private boat trips.",
+  "ru": {
+    "name": "Острова Рача",
+    "shortDescription": "Рача Яй и Рача Ной: белый песок и прозрачная вода к югу от Пхукета.",
+    "description": "Острова Рача (их называют и Райя) лежат к югу от Пхукета. На Рача Яй — бухты с белым песком и гранитные берега; Рача Ной меньше, туда ездят в основном ради дайвинга и снорклинга.\n\nПереход короткий, поэтому получается спокойный день с долгим купанием.",
+    "activities": [
+      "Купание с пляжа на Рача Яй",
+      "Снорклинг",
+      "Морская прогулка с остановкой на обед"
+    ],
+    "location": "К югу от Пхукета",
+    "seasonNote": "С мая по октябрь море обычно неспокойнее.",
+    "seoTitle": "Острова Рача с Пхукета: пляжи и поездки",
+    "metaDescription": "Рача Яй и Рача Ной к югу от Пхукета: пляжи, снорклинг, состояние моря и частные поездки на лодке."
+  },
+  "latitude": 7.6,
+  "longitude": 98.37
+}

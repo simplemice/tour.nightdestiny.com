@@ -1,0 +1,38 @@
+{
+  "name": "Phi Phi Islands",
+  "slug": "phi-phi-islands",
+  "status": "published",
+  "featured": true,
+  "order": 1,
+  "shortDescription": "Limestone cliffs, lagoons and beaches between Phuket and Krabi.",
+  "description": "The Phi Phi Islands are part of Krabi province, south-east of Phuket. Phi Phi Don is the inhabited island, with piers, restaurants and viewpoints. Phi Phi Leh is smaller and uninhabited, with high cliffs around Maya Bay and the Pileh lagoon.\n\nOn a private trip you can set the pace: an early start, a swimming stop away from the pier, lunch when it suits you.",
+  "activities": [
+    "Cruising past the cliffs of Phi Phi Leh",
+    "Swimming and snorkelling stops",
+    "A walk on the sand at Maya Bay when it is open",
+    "Lunch on Phi Phi Don"
+  ],
+  "location": "Krabi province, south-east of Phuket",
+  "seasonNote": "Maya Bay closes every year for recovery (1 August to 30 September in 2026). Boats use the Loh Samah side and swimming in Maya Bay is not allowed.",
+  "relatedYachts": [],
+  "relatedTours": [],
+  "seoTitle": "Phi Phi Islands from Phuket: Private Boat Trips",
+  "metaDescription": "What a day at the Phi Phi Islands is like, the Maya Bay closure and the private boat trips we arrange from Phuket.",
+  "ru": {
+    "name": "Острова Пхи-Пхи",
+    "shortDescription": "Известняковые скалы, лагуны и пляжи между Пхукетом и Краби.",
+    "description": "Острова Пхи-Пхи относятся к провинции Краби и лежат к юго-востоку от Пхукета. Пхи-Пхи Дон — обитаемый остров с пирсами, ресторанами и смотровыми площадками. Пхи-Пхи Ле меньше и необитаем, с высокими скалами вокруг бухты Майя и лагуны Пиле.\n\nНа частной поездке темп задаёте вы: ранний старт, купание вдали от пирса, обед тогда, когда удобно.",
+    "activities": [
+      "Прогулка вдоль скал Пхи-Пхи Ле",
+      "Остановки для купания и снорклинга",
+      "Прогулка по песку бухты Майя, когда она открыта",
+      "Обед на Пхи-Пхи Доне"
+    ],
+    "location": "Провинция Краби, к юго-востоку от Пхукета",
+    "seasonNote": "Бухта Майя ежегодно закрывается на восстановление (в 2026 году с 1 августа по 30 сентября). Лодки подходят со стороны Ло Сама, купаться в бухте нельзя.",
+    "seoTitle": "Острова Пхи-Пхи с Пхукета: поездки на лодке",
+    "metaDescription": "Каким будет день на Пхи-Пхи, когда закрыта бухта Майя и какие частные поездки на лодке мы организуем с Пхукета."
+  },
+  "latitude": 7.74,
+  "longitude": 98.77
+}

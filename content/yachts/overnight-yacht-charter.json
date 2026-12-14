@@ -1,0 +1,82 @@
+{
+  "uid": "NDY-012",
+  "name": "Overnight Yacht Charter in Phang Nga Bay",
+  "slug": "overnight-yacht-charter",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 15,
+  "category": "Motor yacht",
+  "tripType": "private",
+  "durationTypes": [
+    "multi-day"
+  ],
+  "mainImage": "/assets/images/photos/partner-tigermarinecharter-027.jpg",
+  "mainImageAlt": "Power catamaran at sunset",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/partner-tigermarinecharter-034.jpg",
+      "alt": "Power catamaran at sunset"
+    },
+    {
+      "src": "/assets/images/photos/partner-tigermarinecharter-031.jpg",
+      "alt": "Power catamaran at sunset"
+    }
+  ],
+  "shortDescription": "Two days and one night on a crewed yacht, with a quiet evening among the limestone islands.",
+  "description": "Staying overnight shows the bay when the day boats have gone home. You sleep in the yacht's cabins, wake at anchor and have the morning for swimming and paddling before heading back.\n\nCabins, meals and the anchorage depend on the yacht and the weather. Overnight capacity is much lower than day capacity, so tell us exactly who sleeps on board.",
+  "duration": "",
+  "destinations": [
+    "phang-nga-bay"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Day 1: board and cruise into Phang Nga Bay",
+    "Day 1: swim, dinner and night at anchor",
+    "Day 2: morning paddle and slow return"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "The boat is offered for your date from a partner fleet; you see its photos, specification and terms before you confirm.",
+    "Seas are usually calmer from November to April; in May to October some departures change or are cancelled.",
+    "National park fees may apply depending on the route; the quote states whether they are included."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 120000,
+  "pricingType": "per-trip",
+  "currency": "THB",
+  "priceNote": "From price is for 2 days / 1 night for about 4 overnight guests; peak season is priced separately.",
+  "priceStatus": "indicative",
+  "seoTitle": "Overnight Yacht Charter Phuket | NightDestiny",
+  "metaDescription": "Overnight private yacht charter from Phuket in Phang Nga Bay: two days, one night, crewed. Price confirmed for your dates.",
+  "illustrativePhotos": true,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://phuketislandcharters.com/product/sambuca-motor-yacht/ (2 days 1 night 120,000 THB; 4+ overnight)",
+  "ru": {
+    "name": "Яхта с ночёвкой в заливе Пханг Нга",
+    "shortDescription": "Два дня и одна ночь на яхте с экипажем и тихий вечер среди известняковых островов.",
+    "description": "Ночёвка позволяет увидеть залив, когда дневные катера уже ушли. Вы спите в каютах, просыпаетесь на якоре и утром купаетесь и катаетесь на каяках перед возвращением.\n\nКаюты, питание и якорная стоянка зависят от яхты и погоды. Ночная вместимость намного меньше дневной, поэтому напишите точно, кто ночует на борту.",
+    "seoTitle": "Яхта с ночёвкой на Пхукете | NightDestiny",
+    "metaDescription": "Частная яхта с ночёвкой из Пхукета по заливу Пханг Нга: 2 дня и 1 ночь с экипажем. Цена на ваши даты.",
+    "important": [
+      "Лодку на вашу дату подбираем у партнёров; фото, характеристики и условия вы увидите до подтверждения.",
+      "С ноября по апрель море обычно спокойнее; с мая по октябрь часть выходов переносят или отменяют.",
+      "В зависимости от маршрута возможен сбор нацпарка; в расчёте указано, включён ли он."
+    ],
+    "itinerary": [
+      "День 1: посадка и переход в залив Пханг Нга",
+      "День 1: купание, ужин и ночь на якоре",
+      "День 2: утренняя прогулка на каяках и возвращение"
+    ],
+    "priceNote": "Начальная цена за 2 дня / 1 ночь примерно на 4 ночующих гостей; в пик сезона цены другие.",
+    "meetingPoint": "",
+    "mainImageAlt": "Моторный катамаран на закате"
+  },
+  "guests": 4
+}

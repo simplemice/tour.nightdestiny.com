@@ -1,0 +1,13 @@
+{
+  "name": "Coral Island (Koh Hey)",
+  "slug": "coral-island",
+  "status": "published",
+  "order": 20,
+  "location": "Off the south-east coast of Phuket",
+  "latitude": 7.743,
+  "longitude": 98.381,
+  "ru": {
+    "name": "Коралловый остров (Ко Хэй)",
+    "location": "У юго-восточного побережья Пхукета"
+  }
+}

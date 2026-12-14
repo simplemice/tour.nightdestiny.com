@@ -1,0 +1,82 @@
+{
+  "name": "Similan Islands Trip",
+  "slug": "similan-islands-day-trip",
+  "status": "published",
+  "featured": false,
+  "order": 4,
+  "category": "Shared island tour",
+  "mainImage": "/assets/images/photos/similan-islands-bay.jpg",
+  "mainImageAlt": "Boats anchored in a bright bay at the Similan Islands",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/similan-islands-boulders.jpg",
+      "alt": "Boats and granite boulders at the Similan Islands"
+    }
+  ],
+  "shortDescription": "Granite boulders and clear water in a national park north-west of Phuket. Seasonal.",
+  "description": "A long day to the Similan Islands, a national park off Phang Nga province. It starts with a drive north from Phuket to the pier, followed by the sea crossing.\n\nThe islands are known for large granite boulders, pale sand and good visibility for snorkelling.",
+  "duration": "",
+  "groupSize": "Private trip for your group, or ask about joining options",
+  "destinations": [
+    "similan-islands"
+  ],
+  "included": [],
+  "excluded": [],
+  "meetingPoint": "",
+  "pickup": "Tell us where you are staying; pickup is confirmed with your quote.",
+  "important": [
+    "The national park is open seasonally. The 2026–27 season runs from 15 October 2026 to 15 May 2027.",
+    "Park entry limits apply, so ask early for your date.",
+    "The route can change with sea conditions and weather."
+  ],
+  "price": 2600,
+  "pricingType": "per-person",
+  "currency": "THB",
+  "priceNote": "Shared day trip; season about mid October to mid May. Children from about ฿2,400.",
+  "seoTitle": "Similan Islands Day Trip from Phuket (2026–27 Season)",
+  "metaDescription": "Similan Islands trip from Phuket: granite boulders and clear water. National park open 15 October 2026 to 15 May 2027. Request your date.",
+  "ru": {
+    "name": "Поездка на Симиланские острова",
+    "mainImageAlt": "Катера на якоре в бухте Симиланских островов",
+    "shortDescription": "Гранитные валуны и прозрачная вода в национальном парке к северо-западу от Пхукета. Только в сезон.",
+    "description": "Длинный день на Симиланских островах — национальном парке у провинции Пханг Нга. Сначала дорога на север от Пхукета до пирса, затем морской переход.\n\nОстрова известны огромными гранитными валунами, светлым песком и хорошей видимостью для снорклинга.",
+    "important": [
+      "Национальный парк открыт сезонно. Сезон 2026–27: с 15 октября 2026 по 15 мая 2027.",
+      "Число посетителей парка ограничено, поэтому узнавайте о своей дате заранее.",
+      "Маршрут может измениться из-за погоды и состояния моря."
+    ],
+    "groupSize": "Частная поездка для вашей компании; можно спросить о групповых вариантах",
+    "pickup": "Напишите, где вы живёте; трансфер подтверждается вместе с ценой.",
+    "seoTitle": "Симиланские острова с Пхукета, сезон 2026–27",
+    "metaDescription": "Поездка на Симиланские острова с Пхукета: гранитные валуны и прозрачная вода. Парк открыт с 15 октября 2026 по 15 мая 2027.",
+    "itinerary": [
+      "Ранний трансфер и дорога на север к причалу",
+      "Спидбот на Симиланы",
+      "Остановки для снорклинга",
+      "Пляж и смотровая",
+      "Возвращение вечером"
+    ],
+    "priceNote": "Групповая поездка; сезон примерно с середины октября до середины мая. Дети от ฿2 400."
+  },
+  "uid": "NDY-004",
+  "tripType": "private-or-shared",
+  "durationTypes": [
+    "full-day"
+  ],
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "sourceNotes": "Published as an enquiry-only listing (price on request). Supplier not yet confirmed. Price source (2026-12-14): https://mangotravel.net/tours/similan-classic/ (2,600 / 2,400)",
+  "illustrativePhotos": false,
+  "imagesVerified": true,
+  "itinerary": [
+    "Early pickup and drive north to the pier",
+    "Speedboat to the Similans",
+    "Snorkelling stops",
+    "Beach and viewpoint",
+    "Return in the evening"
+  ],
+  "itineraryType": "illustrative",
+  "priceStatus": "indicative"
+}

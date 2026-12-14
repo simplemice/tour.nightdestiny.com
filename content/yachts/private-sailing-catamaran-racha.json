@@ -1,0 +1,83 @@
+{
+  "uid": "NDY-014",
+  "name": "Private Sailing Catamaran Day to Racha Yai",
+  "slug": "private-sailing-catamaran-racha",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 20,
+  "category": "Sailing catamaran",
+  "tripType": "private",
+  "durationTypes": [
+    "full-day"
+  ],
+  "mainImage": "/assets/images/photos/partner-tigermarinecharter-022.jpg",
+  "mainImageAlt": "Catamaran with a mast anchored near an island",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/partner-tigermarinecharter-023.jpg",
+      "alt": "Catamaran with a mast anchored near an island"
+    },
+    {
+      "src": "/assets/images/photos/partner-tigermarinecharter-029.jpg",
+      "alt": "Catamaran with a mast anchored near an island"
+    }
+  ],
+  "shortDescription": "A full day under sail or motor on a private catamaran to the clear bays of Racha Yai.",
+  "description": "A sailing catamaran is wide, stable and unhurried, with netting at the bow and shade at the stern. Racha Yai, south of Phuket, is a good target: white sand, clear water and easy snorkelling.\n\nHow much of the day is under sail depends on the wind. You can ask to add Coral Island or a sunset leg.",
+  "duration": "",
+  "destinations": [
+    "racha-islands",
+    "coral-island"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Depart Chalong area",
+    "Passage to Racha Yai",
+    "Snorkelling and beach time",
+    "Return under sail if the wind allows"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "The boat is offered for your date from a partner fleet; you see its photos, specification and terms before you confirm.",
+    "Seas are usually calmer from November to April; in May to October some departures change or are cancelled."
+  ],
+  "meetingPoint": "Chalong Pier (to be confirmed for your date)",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 46000,
+  "pricingType": "per-boat",
+  "currency": "THB",
+  "priceNote": "Full day; rates vary widely with boat size.",
+  "priceStatus": "average",
+  "seoTitle": "Private Sailing Catamaran Phuket | NightDestiny",
+  "metaDescription": "Private sailing catamaran charter from Phuket to Racha Yai: stable deck, snorkelling, full day. Low and high season rates differ.",
+  "illustrativePhotos": true,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://phuket-yacht-tour.com/en/bkl-catamaran/ (Racha Yai 10:00-16:00, 22,900 low / 27,900 high; holiday surcharges) Average price (2026-12-14) from: https://phuket-yacht-tour.com/en/bkl-catamaran/ (22,900); https://bluevoyagethailand.com/en/phuket-catamaran-charter/ (12 h 70,000)",
+  "ru": {
+    "name": "Частный парусный катамаран на остров Рача Яй",
+    "shortDescription": "Целый день под парусом или мотором на частном катамаране к прозрачным бухтам Рача Яй.",
+    "description": "Парусный катамаран широкий, устойчивый и неторопливый: сетка на носу и тень на корме. Рача Яй к югу от Пхукета — хорошая цель: белый песок, чистая вода и простой снорклинг.\n\nСколько идти под парусом, зависит от ветра. Можно добавить Коралловый остров или закат.",
+    "seoTitle": "Парусный катамаран на Пхукете | NightDestiny",
+    "metaDescription": "Частный парусный катамаран с Пхукета на Рача Яй: устойчивая палуба, снорклинг, целый день. Цены зависят от сезона.",
+    "important": [
+      "Лодку на вашу дату подбираем у партнёров; фото, характеристики и условия вы увидите до подтверждения.",
+      "С ноября по апрель море обычно спокойнее; с мая по октябрь часть выходов переносят или отменяют."
+    ],
+    "itinerary": [
+      "Выход из района Чалонга",
+      "Переход к Рача Яй",
+      "Снорклинг и пляж",
+      "Возвращение под парусом, если позволит ветер"
+    ],
+    "priceNote": "Целый день; цена сильно зависит от размера.",
+    "meetingPoint": "Пирс Чалонг (подтверждается на вашу дату)",
+    "mainImageAlt": "Катамаран с мачтой на якоре у острова"
+  },
+  "guests": 15
+}

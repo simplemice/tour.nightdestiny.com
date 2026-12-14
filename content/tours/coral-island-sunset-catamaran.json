@@ -1,0 +1,82 @@
+{
+  "uid": "NDY-028",
+  "name": "Coral Island Sunset Catamaran with Dinner",
+  "slug": "coral-island-sunset-catamaran",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 60,
+  "category": "Sunset cruise",
+  "tripType": "shared",
+  "durationTypes": [
+    "half-day",
+    "evening"
+  ],
+  "mainImage": "/assets/images/photos/red-sail-at-sunset.jpg",
+  "mainImageAlt": "A sailing boat with a red sail at sunset",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/sailing-catamaran-sunset.jpg",
+      "alt": "A sailing catamaran silhouetted against an orange sunset"
+    }
+  ],
+  "shortDescription": "An afternoon on Coral Island, then a buffet dinner on a sailing catamaran as the sun goes down.",
+  "description": "This is the relaxed way to see an Andaman sunset: join other guests on a sailing catamaran, spend the warm part of the afternoon at Coral Island and eat on deck on the way back.\n\nSunset is roughly 18:00 to 18:50 depending on the month.",
+  "duration": "",
+  "destinations": [
+    "coral-island"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Afternoon pickup",
+    "Sail to Coral Island",
+    "Beach and swim",
+    "Dinner on board at sunset",
+    "Return in the evening"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "The route can change with sea conditions, tide and weather.",
+    "Seas are usually calmer from November to April; in May to October some departures change or are cancelled.",
+    "Cloud can hide the sunset, especially in the rainy season."
+  ],
+  "meetingPoint": "Chalong Pier (to be confirmed)",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 2195,
+  "pricingType": "per-person",
+  "currency": "THB",
+  "priceNote": "Child rate about ฿1,945; some pickup areas cost extra.",
+  "priceStatus": "indicative",
+  "seoTitle": "Phuket Sunset Cruise with Dinner | NightDestiny",
+  "metaDescription": "Shared sunset catamaran from Phuket to Coral Island with dinner on board. Price per person.",
+  "illustrativePhotos": true,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://bookphukettours.com/phuket-sunset-cruise/ (2,195 adult / 1,945 child, sailing catamaran, buffet dinner, Chalong)",
+  "ru": {
+    "name": "Закатный катамаран на Коралловый остров с ужином",
+    "shortDescription": "День на Коралловом острове и ужин-буфет на парусном катамаране на закате.",
+    "description": "Расслабленный способ увидеть андаманский закат: присоединиться к гостям на парусном катамаране, провести тёплую часть дня на Корале и поужинать на палубе на обратном пути.\n\nЗакат примерно с 18:00 до 18:50 в зависимости от месяца.",
+    "seoTitle": "Закатный круиз на Пхукете с ужином | NightDestiny",
+    "metaDescription": "Групповой закатный катамаран с Пхукета на Коралловый остров с ужином на борту. Цена с человека.",
+    "important": [
+      "Маршрут может меняться из-за состояния моря, прилива и погоды.",
+      "С ноября по апрель море обычно спокойнее; с мая по октябрь часть выходов переносят или отменяют.",
+      "Облака могут скрыть закат, особенно в сезон дождей."
+    ],
+    "itinerary": [
+      "Дневной трансфер",
+      "Переход на Коралловый остров",
+      "Пляж и купание",
+      "Ужин на борту на закате",
+      "Возвращение вечером"
+    ],
+    "priceNote": "Детский тариф около ฿1 945; трансфер из части районов платный.",
+    "meetingPoint": "Пирс Чалонг (подтверждается)",
+    "mainImageAlt": "Яхта с красным парусом на закате"
+  }
+}

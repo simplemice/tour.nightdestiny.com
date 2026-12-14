@@ -1,0 +1,79 @@
+{
+  "uid": "NDY-025",
+  "name": "Phang Nga Bay by Premium Catamaran",
+  "slug": "phang-nga-premium-catamaran",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 51,
+  "category": "Premium excursion",
+  "tripType": "shared",
+  "durationTypes": [
+    "full-day"
+  ],
+  "mainImage": "/assets/images/photos/phang-nga-bay-longtail.jpg",
+  "mainImageAlt": "A longtail boat passing limestone islands in Phang Nga Bay",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/ko-tapu-calm-water.jpg",
+      "alt": "Ko Tapu rising from calm water in Phang Nga Bay"
+    }
+  ],
+  "shortDescription": "A shared premium day among the limestone islands, with more deck space and a slower rhythm.",
+  "description": "Phang Nga Bay is sheltered and scenic, which makes it ideal for a large catamaran. The day is about looking: towering karsts, caves and green water from a comfortable deck.\n\nThe boat, dining and activities vary by operator and are confirmed before booking.",
+  "duration": "",
+  "destinations": [
+    "phang-nga-bay"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Transfer to the marina",
+    "Cruise into the bay",
+    "Island and cave viewing",
+    "Meal on board",
+    "Return"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "National park fee for Ao Phang Nga is usually paid per guest (300 THB adult, 150 THB child at the time of research).",
+    "The route can change with sea conditions, tide and weather."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 6900,
+  "pricingType": "per-person",
+  "currency": "THB",
+  "priceNote": "A private cabin, where offered, is charged separately.",
+  "priceStatus": "indicative",
+  "seoTitle": "Phang Nga Bay Catamaran Cruise | NightDestiny",
+  "metaDescription": "Premium shared catamaran day in Phang Nga Bay from Phuket: limestone islands in comfort, price per person.",
+  "illustrativePhotos": false,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://getyourtrip.asia/phuket/tour/phang-nga-bay-pisces-luxury-catamaran/ (6,900-7,900; cabin +10,000)",
+  "ru": {
+    "name": "Залив Пханг Нга на премиум-катамаране",
+    "shortDescription": "Групповой премиум-день среди известняковых островов: больше палубы и спокойный ритм.",
+    "description": "Залив Пханг Нга защищённый и живописный — идеален для большого катамарана. Этот день про виды: отвесные скалы, пещеры и зелёная вода с удобной палубы.\n\nСудно, питание и активности зависят от оператора и подтверждаются до бронирования.",
+    "seoTitle": "Катамаран по заливу Пханг Нга | NightDestiny",
+    "metaDescription": "Премиум-катамаран по заливу Пханг Нга с Пхукета: острова-скалы с комфортом, цена с человека.",
+    "important": [
+      "Сбор нацпарка Ао Пханг Нга обычно оплачивается за каждого гостя (на момент исследования 300 бат взрослый, 150 бат ребёнок).",
+      "Маршрут может меняться из-за состояния моря, прилива и погоды."
+    ],
+    "itinerary": [
+      "Трансфер в марину",
+      "Переход в залив",
+      "Острова и пещеры",
+      "Еда на борту",
+      "Возвращение"
+    ],
+    "priceNote": "Отдельная каюта, если есть, оплачивается дополнительно.",
+    "meetingPoint": "",
+    "mainImageAlt": "Лонгтейл у известняковых островов залива Пханг Нга"
+  }
+}

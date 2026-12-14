@@ -1,0 +1,86 @@
+{
+  "name": "Phi Phi Islands Boat Trip from Phuket",
+  "slug": "phi-phi-islands-boat-trip",
+  "status": "published",
+  "featured": true,
+  "order": 1,
+  "category": "Private boat trip",
+  "mainImage": "/assets/images/photos/partner-tigermarinecharter-061.jpg",
+  "mainImageAlt": "Speedboat in clear water beside limestone rock",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/partner-tigermarinecharter-063.jpg",
+      "alt": "Speedboat in clear water beside limestone rock"
+    },
+    {
+      "src": "/assets/images/photos/partner-tigermarinecharter-021.jpg",
+      "alt": "Speedboat in clear water beside limestone rock"
+    }
+  ],
+  "shortDescription": "A day on the water to the Phi Phi Islands: limestone cliffs, clear bays and swimming stops.",
+  "description": "A boat trip from Phuket to the Phi Phi Islands, south-east across the Andaman Sea. The usual highlights are the cliffs and lagoons of Phi Phi Leh, the view of Maya Bay and time on or around Phi Phi Don.\n\nTell us whether you want beaches, snorkelling, photographs or a slow lunch, and how early you like to start. We propose a boat and route for your group and confirm the price before you book.",
+  "duration": "",
+  "groupSize": "Private trip for your group, or ask about joining options",
+  "destinations": [
+    "phi-phi-islands"
+  ],
+  "included": [],
+  "excluded": [],
+  "meetingPoint": "",
+  "pickup": "Tell us where you are staying; pickup is confirmed with your quote.",
+  "important": [
+    "Maya Bay closes every year for recovery (in 2026: 1 August to 30 September). Swimming is not allowed in the bay.",
+    "National park fees may apply; your quote states whether they are included.",
+    "The route can change with sea conditions and weather."
+  ],
+  "price": 39000,
+  "pricingType": "per-boat",
+  "currency": "THB",
+  "priceNote": "Private speedboat, full day; park fees not included.",
+  "seoTitle": "Phi Phi Private Boat Trip from Phuket | NightDestiny",
+  "metaDescription": "Private boat trip from Phuket to the Phi Phi Islands: Phi Phi Leh cliffs, Maya Bay view and swimming stops. Send your date and group size for a price.",
+  "ru": {
+    "name": "Поездка на острова Пхи-Пхи с Пхукета",
+    "mainImageAlt": "Спидбот в прозрачной воде у скалы",
+    "shortDescription": "День на море и островах Пхи-Пхи: известняковые скалы, прозрачные бухты и купание.",
+    "description": "Морская поездка с Пхукета на острова Пхи-Пхи, на юго-восток через Андаманское море. Главное здесь — скалы и лагуны Пхи-Пхи Ле, вид на бухту Майя и время на Пхи-Пхи Доне или рядом.\n\nРасскажите, что вам важнее: пляжи, снорклинг, фотографии или неспешный обед, и насколько рано вы готовы выезжать. Мы предложим лодку и маршрут для вашей группы и подтвердим цену до бронирования.",
+    "important": [
+      "Бухта Майя ежегодно закрывается на восстановление (в 2026 году с 1 августа по 30 сентября). Купаться в бухте запрещено.",
+      "Возможен сбор национального парка; в расчёте указано, включён ли он.",
+      "Маршрут может измениться из-за погоды и состояния моря."
+    ],
+    "groupSize": "Частная поездка для вашей компании; можно спросить о групповых вариантах",
+    "pickup": "Напишите, где вы живёте; трансфер подтверждается вместе с ценой.",
+    "seoTitle": "Поездка на Пхи-Пхи с Пхукета на лодке | NightDestiny",
+    "metaDescription": "Частная поездка на лодке с Пхукета на острова Пхи-Пхи: скалы Пхи-Пхи Ле, бухта Майя и купание. Напишите дату и размер группы, и мы назовём цену.",
+    "itinerary": [
+      "Трансфер или встреча на причале",
+      "Переход к Пхи-Пхи Ле",
+      "Вид на Майя Бэй и лагуна Пиле",
+      "Обед и время на Пхи-Пхи Доне",
+      "Возвращение на Пхукет"
+    ],
+    "priceNote": "Частный спидбот на день; сборы нацпарка не включены."
+  },
+  "uid": "NDY-001",
+  "tripType": "private",
+  "durationTypes": [
+    "full-day"
+  ],
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "sourceNotes": "Published as an enquiry-only listing (price on request). Supplier not yet confirmed. Price source (2026-12-14): https://phuket-yacht-tour.com/en/speedboat-888/ (Phi Phi 21,000 / 23,000) Average price (2026-12-14) from: https://tigermarinecharter.com/limpopo-28ft-axopar-tee-top-speedboat/ (39,500); https://bluevoyagethailand.com/en/phi-phi-private-yacht-phuket-or-krabi/ (55,000); https://bookphukettours.com/phuket-private-speedboat/ (35,995); https://phuket-yacht-tour.com/en/speedboat-888/ (21,000)",
+  "illustrativePhotos": true,
+  "imagesVerified": true,
+  "itinerary": [
+    "Pickup or meet at the pier",
+    "Cruise to Phi Phi Leh",
+    "Maya Bay view and Pileh Lagoon",
+    "Lunch and time on Phi Phi Don",
+    "Return to Phuket"
+  ],
+  "itineraryType": "illustrative",
+  "priceStatus": "average"
+}

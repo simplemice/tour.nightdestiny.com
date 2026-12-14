@@ -1,0 +1,32 @@
+# Same approach as estate.nightdestiny.com: rebuild pages when content changes and commit them back.
+# GitHub Pages publishes from the root of the main branch. Not active until the repository is pushed.
+name: Build content
+on:
+  push:
+    branches: [main]
+    paths: ['content/**', 'assets/**', '!assets/img/**', 'scripts/**', '.pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: build-content
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Build and check (bad content fails the job; nothing is committed)
+        run: npm run build
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "chore: rebuild site from content [skip ci]"
+          git pull --rebase origin main
+          git push

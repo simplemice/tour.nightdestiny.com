@@ -1,0 +1,36 @@
+{
+  "name": "Khai Islands",
+  "slug": "khai-islands",
+  "status": "published",
+  "featured": false,
+  "order": 6,
+  "shortDescription": "Three tiny islands close to Phuket with shallow, bright water.",
+  "description": "Khai Nok, Khai Nai and Khai Nui are three small islands off Phuket’s east coast. Sand, rocks and shallow water with many fish make them an easy half-day outing.\n\nBecause the islands are small, the time of day matters: ask us about quieter hours.",
+  "activities": [
+    "Swimming in shallow water",
+    "Snorkelling close to shore",
+    "Half-day boat trip"
+  ],
+  "location": "Off the east coast of Phuket",
+  "seasonNote": "",
+  "relatedYachts": [],
+  "relatedTours": [],
+  "seoTitle": "Khai Islands from Phuket: Half-Day Boat Trips",
+  "metaDescription": "Khai Nok, Khai Nai and Khai Nui off Phuket: shallow water, best timing and half-day boat trips.",
+  "ru": {
+    "name": "Острова Кхай",
+    "shortDescription": "Три крошечных острова рядом с Пхукетом с мелкой светлой водой.",
+    "description": "Кхай Нок, Кхай Най и Кхай Нуи — три небольших острова у восточного побережья Пхукета. Песок, камни и мелководье с множеством рыб делают их удобной поездкой на полдня.\n\nОстрова маленькие, поэтому важно время: спросите нас о более спокойных часах.",
+    "activities": [
+      "Купание на мелководье",
+      "Снорклинг у берега",
+      "Поездка на лодке на полдня"
+    ],
+    "location": "У восточного побережья Пхукета",
+    "seasonNote": "",
+    "seoTitle": "Острова Кхай с Пхукета: поездки на полдня",
+    "metaDescription": "Кхай Нок, Кхай Най и Кхай Нуи у Пхукета: мелководье, когда меньше людей и поездки на полдня."
+  },
+  "latitude": 7.9,
+  "longitude": 98.52
+}

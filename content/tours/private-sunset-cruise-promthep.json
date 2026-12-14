@@ -1,0 +1,80 @@
+{
+  "uid": "NDY-030",
+  "name": "Private Sunset Cruise off Promthep Cape",
+  "slug": "private-sunset-cruise-promthep",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 62,
+  "category": "Sunset cruise",
+  "tripType": "private",
+  "durationTypes": [
+    "evening"
+  ],
+  "mainImage": "/assets/images/photos/phuket-rocky-shore-sunset.jpg",
+  "mainImageAlt": "Sunset sky over a rocky Phuket shore",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/red-sail-at-sunset.jpg",
+      "alt": "A sailing boat with a red sail at sunset"
+    }
+  ],
+  "shortDescription": "Your own boat for the golden hour off the southern tip of Phuket.",
+  "description": "A few hours on the water at the end of the day, off Promthep Cape where Phuket faces the open sea to the west. Good for couples, proposals and small celebrations.\n\nThe boat offered depends on your group and date; food and drinks can be arranged where the boat allows.",
+  "duration": "",
+  "destinations": [
+    "coral-island"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Depart in the late afternoon",
+    "Cruise south along the coast",
+    "Sunset off Promthep Cape",
+    "Return after dark"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "The boat is offered for your date from a partner fleet; you see its photos, specification and terms before you confirm.",
+    "The route can change with sea conditions, tide and weather.",
+    "Seas are usually calmer from November to April; in May to October some departures change or are cancelled."
+  ],
+  "meetingPoint": "Chalong Pier (to be confirmed)",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 24000,
+  "pricingType": "per-boat",
+  "currency": "THB",
+  "priceNote": "About 3–4 hours at sunset.",
+  "priceStatus": "average",
+  "seoTitle": "Private Sunset Cruise Phuket | NightDestiny",
+  "metaDescription": "Private sunset cruise off Promthep Cape in Phuket on your own boat. Price per boat, confirmed for your date.",
+  "illustrativePhotos": true,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://phuket-yacht-tour.com/en/bkl-catamaran/ (Promthep sunset 16:00-19:00, 15,900 low / 19,900 high) Average price (2026-12-14) from: https://phuket-yacht-tour.com/en/bkl-catamaran/ (15,900); https://henleyvoyages.com/destinations/coral-island/ (22,000); https://bluevoyagethailand.com/en/phuket-catamaran-charter/ (35,000)",
+  "ru": {
+    "name": "Частный закатный круиз у мыса Промтеп",
+    "shortDescription": "Своя лодка на золотой час у южной оконечности Пхукета.",
+    "description": "Несколько часов на воде в конце дня у мыса Промтеп, где Пхукет смотрит в открытое море на запад. Хорошо для пары, предложения руки и небольшого праздника.\n\nЛодка зависит от состава и даты; еду и напитки организуем, если позволяет судно.",
+    "seoTitle": "Частный закатный круиз на Пхукете | NightDestiny",
+    "metaDescription": "Частный круиз на закате у мыса Промтеп на своей лодке. Цена за лодку, подтверждается на дату.",
+    "important": [
+      "Лодку на вашу дату подбираем у партнёров; фото, характеристики и условия вы увидите до подтверждения.",
+      "Маршрут может меняться из-за состояния моря, прилива и погоды.",
+      "С ноября по апрель море обычно спокойнее; с мая по октябрь часть выходов переносят или отменяют."
+    ],
+    "itinerary": [
+      "Выход ближе к вечеру",
+      "Переход на юг вдоль берега",
+      "Закат у мыса Промтеп",
+      "Возвращение после заката"
+    ],
+    "priceNote": "Около 3–4 часов на закате.",
+    "meetingPoint": "Пирс Чалонг (подтверждается)",
+    "mainImageAlt": "Закатное небо над каменистым берегом Пхукета"
+  },
+  "guests": 15
+}

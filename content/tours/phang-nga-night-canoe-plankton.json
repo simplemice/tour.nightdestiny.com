@@ -1,0 +1,81 @@
+{
+  "uid": "NDY-027",
+  "name": "Twilight Sea Canoe and Glowing Plankton",
+  "slug": "phang-nga-night-canoe-plankton",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 53,
+  "category": "Premium excursion",
+  "tripType": "shared",
+  "durationTypes": [
+    "evening"
+  ],
+  "mainImage": "/assets/images/photos/longtails-at-sunset.jpg",
+  "mainImageAlt": "Longtail boats on the shallows at sunset",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/phang-nga-pier-karsts.jpg",
+      "alt": "A small pier facing the limestone islands of Phang Nga Bay"
+    }
+  ],
+  "shortDescription": "Afternoon into night in Phang Nga Bay, paddling hongs and looking for bioluminescence after dark.",
+  "description": "The trip runs late on purpose: the bay empties, the light turns gold, and after dark a sweep of the paddle can make the water sparkle.\n\nBioluminescence is natural and cannot be promised. Moonlight, weather and water conditions all affect what you see.",
+  "duration": "",
+  "destinations": [
+    "phang-nga-bay"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Late-morning pickup",
+    "Afternoon hongs by canoe",
+    "Dinner as the sun sets",
+    "Night paddle",
+    "Return in the evening"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "Plankton glow is a natural effect and is not guaranteed.",
+    "The route can change with sea conditions, tide and weather.",
+    "Bring insect repellent and a light layer for the evening."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 4750,
+  "pricingType": "per-person",
+  "currency": "THB",
+  "priceNote": "Child 7–12 about ฿2,345, under 7 free at source; source includes transfers, meals and park fee.",
+  "priceStatus": "indicative",
+  "seoTitle": "Bioluminescent Plankton Tour Phuket | NightDestiny",
+  "metaDescription": "Evening sea canoe trip in Phang Nga Bay with glowing plankton when conditions allow. Price per person.",
+  "illustrativePhotos": true,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://bookphukettours.com/phuket-kayaking-sea-canoe/ (4,750 adult / 2,345 child 7-12; Ao Po return 20:00)",
+  "ru": {
+    "name": "Вечерние каноэ и светящийся планктон",
+    "shortDescription": "С дня до ночи в заливе Пханг Нга: каноэ по хонгам и поиски свечения после заката.",
+    "description": "Тур намеренно поздний: залив пустеет, свет становится золотым, а после заката взмах весла может заставить воду искриться.\n\nБиолюминесценция — природное явление, гарантировать её нельзя: на видимость влияют луна, погода и вода.",
+    "seoTitle": "Светящийся планктон на Пхукете | NightDestiny",
+    "metaDescription": "Вечерние каноэ в заливе Пханг Нга и светящийся планктон, когда позволяют условия. Цена с человека.",
+    "important": [
+      "Свечение планктона — природный эффект и не гарантируется.",
+      "Маршрут может меняться из-за состояния моря, прилива и погоды.",
+      "Возьмите репеллент и лёгкую накидку на вечер."
+    ],
+    "itinerary": [
+      "Трансфер ближе к полудню",
+      "Хонги на каноэ днём",
+      "Ужин на закате",
+      "Ночная прогулка на каноэ",
+      "Возвращение вечером"
+    ],
+    "priceNote": "Дети 7–12 лет около ฿2 345, до 7 бесплатно (у источника); там же включены трансфер, еда и сбор.",
+    "meetingPoint": "",
+    "mainImageAlt": "Лонгтейлы на мелководье на закате"
+  }
+}

@@ -1,0 +1,409 @@
+# Pages CMS configuration: https://pagescms.org/docs/
+# Content is JSON in /content. Images are uploaded to /assets/images. scripts/build.mjs makes the static site.
+media:
+  input: assets/images
+  output: /assets/images
+  rename: safe
+  extensions: [jpg, jpeg, png, webp]
+
+content:
+  - name: yachts
+    label: Yachts
+    type: collection
+    path: content/yachts
+    format: json
+    subfolders: false
+    filename: "{primary}.json"
+    view: { primary: name, fields: [name, status, order], search: [name] }
+    fields:
+      - { name: name, label: "Name", type: string, required: true }
+      - { name: slug, label: "Slug (web address)", type: string, required: true, description: "Lowercase words with hyphens, e.g. phi-phi-islands. Changing it changes the page address.", pattern: { regex: "^[a-z0-9]+(-[a-z0-9]+)*$", message: "Lowercase letters, numbers and hyphens only" } }
+      - { name: status, label: "Status", type: select, required: true, default: draft, options: { values: [draft, pending_verification, published] } }
+      - { name: featured, label: "Featured on home page", type: boolean, default: false }
+      - { name: order, label: "Sort order (small numbers first)", type: number, default: 100 }
+      - { name: demo, label: "Demonstration entry (can never be published)", type: boolean, default: false }
+      - { name: category, label: "Yacht category", type: select, options: { values: [Sailing yacht, Motor yacht, Sailing catamaran, Power catamaran, Speedboat, Longtail boat] } }
+      - { name: mainImage, label: "Main image (required to publish)", type: image, options: { path: assets/images/yachts, extensions: [jpg, jpeg, png, webp] } }
+      - { name: mainImageAlt, label: "Main image description (alt text)", type: string }
+      - name: gallery
+        label: Photo gallery
+        type: object
+        list: true
+        fields:
+          - { name: src, label: Photo, type: image, options: { path: assets/images/yachts, extensions: [jpg, jpeg, png, webp] } }
+          - { name: alt, label: Description (alt text), type: string }
+      - { name: shortDescription, label: "Short description (cards and search results)", type: string }
+      - { name: description, label: "Full description", type: text, description: "Plain text. Blank line starts a new paragraph." }
+      - { name: guests, label: "Guest capacity", type: number }
+      - { name: cabins, label: "Cabins", type: number }
+      - { name: bathrooms, label: "Bathrooms", type: number }
+      - { name: crew, label: "Crew", type: string }
+      - { name: meetingPoint, label: "Departure point", type: string }
+      - { name: pickup, label: "Pickup information", type: string }
+      - { name: duration, label: "Duration text (only if confirmed)", type: string }
+      - { name: uid, label: "Unique ID", type: string }
+      - { name: tripType, label: "Private or shared", type: select, options: { values: [private, shared, private-or-shared] } }
+      - { name: durationTypes, label: "Duration type (filter)", type: select, options: { multiple: true, values: [half-day, full-day, evening, multi-day] } }
+      - { name: itinerary, label: "Itinerary (one step per line)", type: string, list: true }
+      - { name: itineraryType, label: "Itinerary status", type: select, options: { values: [illustrative, confirmed] } }
+      - { name: returnInfo, label: "Return point / time", type: string }
+      - { name: illustrativePhotos, label: "Photos are illustrative (shows a note)", type: boolean }
+      - { name: supplierDependent, label: "INTERNAL: depends on a supplier", type: boolean }
+      - { name: supplierVerified, label: "INTERNAL: supplier verified", type: boolean }
+      - { name: priceVerified, label: "INTERNAL: price verified", type: boolean }
+      - { name: itineraryVerified, label: "INTERNAL: itinerary verified", type: boolean }
+      - { name: imagesVerified, label: "INTERNAL: image licences checked", type: boolean }
+      - { name: sourceNotes, label: "INTERNAL: source and research notes (never shown on the site)", type: text }
+      - { name: destinations, label: "Destinations", type: reference, options: { collection: destinations, multiple: true, search: name, value: "{fields.slug}", label: "{name}" } }
+      - { name: included, label: "Included services", type: string, list: true }
+      - { name: excluded, label: "Not included", type: string, list: true }
+      - { name: important, label: "Important information", type: string, list: true }
+      - { name: price, label: "Price in THB (empty = Price on request)", type: number }
+      - { name: pricingType, label: "Price type", type: select, default: on-request, options: { values: [on-request, per-person, per-group, per-yacht, per-trip, per-day, per-boat] } }
+      - { name: currency, label: "Currency (USD is converted automatically)", type: select, default: THB, options: { values: [THB] } }
+      - { name: priceNote, label: "Price conditions (shown under the price)", type: string }
+      - { name: priceStatus, label: "Price status (indicative = not yet confirmed by supplier)", type: select, options: { values: [indicative, average, verified] } }
+      - { name: builder, label: "Builder (structured data)", type: string }
+      - { name: model, label: "Model", type: string }
+      - { name: yearBuilt, label: "Year built", type: number }
+      - { name: lengthM, label: "Length in metres", type: number }
+      - { name: seoTitle, label: "SEO title (optional)", type: string }
+      - { name: metaDescription, label: "Meta description (optional)", type: text }
+      - name: ru
+        label: Russian translation (empty field = English is shown)
+        type: object
+        fields:
+          - { name: name, label: "Name", type: string }
+          - { name: mainImageAlt, label: "Main image alt", type: string }
+          - { name: shortDescription, label: "Short description", type: string }
+          - { name: description, label: "Description", type: text }
+          - { name: crew, label: "Crew", type: string }
+          - { name: meetingPoint, label: "Meeting point", type: string }
+          - { name: pickup, label: "Pickup", type: string }
+          - { name: duration, label: "Duration", type: string }
+          - { name: itinerary, label: "Itinerary", type: string, list: true }
+          - { name: returnInfo, label: "Return info", type: string }
+          - { name: included, label: "Included", type: string, list: true }
+          - { name: excluded, label: "Excluded", type: string, list: true }
+          - { name: important, label: "Important", type: string, list: true }
+          - { name: priceNote, label: "Price note", type: string }
+          - { name: seoTitle, label: "Seo title", type: string }
+          - { name: metaDescription, label: "Meta description", type: text }
+
+  - name: tours
+    label: Tours & Excursions
+    type: collection
+    path: content/tours
+    format: json
+    subfolders: false
+    filename: "{primary}.json"
+    view: { primary: name, fields: [name, status, order], search: [name] }
+    fields:
+      - { name: name, label: "Name", type: string, required: true }
+      - { name: slug, label: "Slug (web address)", type: string, required: true, description: "Lowercase words with hyphens, e.g. phi-phi-islands. Changing it changes the page address.", pattern: { regex: "^[a-z0-9]+(-[a-z0-9]+)*$", message: "Lowercase letters, numbers and hyphens only" } }
+      - { name: status, label: "Status", type: select, required: true, default: draft, options: { values: [draft, pending_verification, published] } }
+      - { name: featured, label: "Featured on home page", type: boolean, default: false }
+      - { name: order, label: "Sort order (small numbers first)", type: number, default: 100 }
+      - { name: category, label: "Category", type: select, options: { values: [Private boat trip, Shared island tour, Premium excursion, Sunset cruise, Land tour] } }
+      - { name: mainImage, label: "Main image (required to publish)", type: image, options: { path: assets/images/tours, extensions: [jpg, jpeg, png, webp] } }
+      - { name: mainImageAlt, label: "Main image description (alt text)", type: string }
+      - name: gallery
+        label: Photo gallery
+        type: object
+        list: true
+        fields:
+          - { name: src, label: Photo, type: image, options: { path: assets/images/tours, extensions: [jpg, jpeg, png, webp] } }
+          - { name: alt, label: Description (alt text), type: string }
+      - { name: shortDescription, label: "Short description (cards and search results)", type: string }
+      - { name: description, label: "Full description", type: text, description: "Plain text. Blank line starts a new paragraph." }
+      - { name: duration, label: "Duration", type: string, description: "Only if confirmed, e.g. Full day" }
+      - { name: groupSize, label: "Group size", type: string }
+      - { name: guests, label: "Guest capacity", type: number }
+      - { name: uid, label: "Unique ID", type: string }
+      - { name: tripType, label: "Private or shared", type: select, options: { values: [private, shared, private-or-shared] } }
+      - { name: durationTypes, label: "Duration type (filter)", type: select, options: { multiple: true, values: [half-day, full-day, evening, multi-day] } }
+      - { name: itinerary, label: "Itinerary (one step per line)", type: string, list: true }
+      - { name: itineraryType, label: "Itinerary status", type: select, options: { values: [illustrative, confirmed] } }
+      - { name: returnInfo, label: "Return point / time", type: string }
+      - { name: illustrativePhotos, label: "Photos are illustrative (shows a note)", type: boolean }
+      - { name: supplierDependent, label: "INTERNAL: depends on a supplier", type: boolean }
+      - { name: supplierVerified, label: "INTERNAL: supplier verified", type: boolean }
+      - { name: priceVerified, label: "INTERNAL: price verified", type: boolean }
+      - { name: itineraryVerified, label: "INTERNAL: itinerary verified", type: boolean }
+      - { name: imagesVerified, label: "INTERNAL: image licences checked", type: boolean }
+      - { name: sourceNotes, label: "INTERNAL: source and research notes (never shown on the site)", type: text }
+      - { name: destinations, label: "Destinations", type: reference, options: { collection: destinations, multiple: true, search: name, value: "{fields.slug}", label: "{name}" } }
+      - { name: included, label: "Included services", type: string, list: true }
+      - { name: excluded, label: "Not included", type: string, list: true }
+      - { name: important, label: "Important information", type: string, list: true }
+      - { name: meetingPoint, label: "Meeting point", type: string }
+      - { name: pickup, label: "Pickup information", type: string }
+      - { name: price, label: "Price in THB (empty = Price on request)", type: number }
+      - { name: pricingType, label: "Price type", type: select, default: on-request, options: { values: [on-request, per-person, per-group, per-yacht, per-trip, per-day, per-boat] } }
+      - { name: currency, label: "Currency (USD is converted automatically)", type: select, default: THB, options: { values: [THB] } }
+      - { name: priceNote, label: "Price conditions (shown under the price)", type: string }
+      - { name: priceStatus, label: "Price status (indicative = not yet confirmed by supplier)", type: select, options: { values: [indicative, average, verified] } }
+      - { name: seoTitle, label: "SEO title (optional)", type: string }
+      - { name: metaDescription, label: "Meta description (optional)", type: text }
+      - name: ru
+        label: Russian translation (empty field = English is shown)
+        type: object
+        fields:
+          - { name: name, label: "Name", type: string }
+          - { name: mainImageAlt, label: "Main image alt", type: string }
+          - { name: shortDescription, label: "Short description", type: string }
+          - { name: description, label: "Description", type: text }
+          - { name: duration, label: "Duration", type: string }
+          - { name: groupSize, label: "Group size", type: string }
+          - { name: itinerary, label: "Itinerary", type: string, list: true }
+          - { name: returnInfo, label: "Return info", type: string }
+          - { name: included, label: "Included", type: string, list: true }
+          - { name: excluded, label: "Excluded", type: string, list: true }
+          - { name: important, label: "Important", type: string, list: true }
+          - { name: meetingPoint, label: "Meeting point", type: string }
+          - { name: pickup, label: "Pickup", type: string }
+          - { name: priceNote, label: "Price note", type: string }
+          - { name: seoTitle, label: "Seo title", type: string }
+          - { name: metaDescription, label: "Meta description", type: text }
+
+  - name: destinations
+    label: Place names (labels on trips, no pages)
+    type: collection
+    path: content/destinations
+    format: json
+    subfolders: false
+    filename: "{primary}.json"
+    view: { primary: name, fields: [name, status, order], search: [name] }
+    fields:
+      - { name: name, label: "Name", type: string, required: true }
+      - { name: slug, label: "Slug (web address)", type: string, required: true, description: "Lowercase words with hyphens, e.g. phi-phi-islands. Changing it changes the page address.", pattern: { regex: "^[a-z0-9]+(-[a-z0-9]+)*$", message: "Lowercase letters, numbers and hyphens only" } }
+      - { name: status, label: "Status", type: select, required: true, default: draft, options: { values: [draft, pending_verification, published] } }
+      - { name: featured, label: "Featured on home page", type: boolean, default: false }
+      - { name: order, label: "Sort order (small numbers first)", type: number, default: 100 }
+      - { name: mainImage, label: "Main image (required to publish)", type: image, options: { path: assets/images/destinations, extensions: [jpg, jpeg, png, webp] } }
+      - { name: mainImageAlt, label: "Main image description (alt text)", type: string }
+      - name: gallery
+        label: Photo gallery
+        type: object
+        list: true
+        fields:
+          - { name: src, label: Photo, type: image, options: { path: assets/images/destinations, extensions: [jpg, jpeg, png, webp] } }
+          - { name: alt, label: Description (alt text), type: string }
+      - { name: shortDescription, label: "Short description (cards and search results)", type: string }
+      - { name: description, label: "Full description", type: text, description: "Plain text. Blank line starts a new paragraph." }
+      - { name: activities, label: "Activities", type: string, list: true }
+      - { name: location, label: "Location information", type: string }
+      - { name: seasonNote, label: "Good to know (season, fees)", type: text }
+      - { name: relatedYachts, label: "Related yachts", type: reference, options: { collection: yachts, multiple: true, search: name, value: "{fields.slug}", label: "{name}" } }
+      - { name: relatedTours, label: "Related tours", type: reference, options: { collection: tours, multiple: true, search: name, value: "{fields.slug}", label: "{name}" } }
+      - { name: latitude, label: "Latitude (map data for search engines)", type: number }
+      - { name: longitude, label: "Longitude", type: number }
+      - { name: seoTitle, label: "SEO title (optional)", type: string }
+      - { name: metaDescription, label: "Meta description (optional)", type: text }
+      - name: ru
+        label: Russian translation (empty field = English is shown)
+        type: object
+        fields:
+          - { name: name, label: "Name", type: string }
+          - { name: mainImageAlt, label: "Main image alt", type: string }
+          - { name: shortDescription, label: "Short description", type: string }
+          - { name: description, label: "Description", type: text }
+          - { name: activities, label: "Activities", type: string, list: true }
+          - { name: location, label: "Location", type: string }
+          - { name: seasonNote, label: "Season note", type: text }
+          - { name: seoTitle, label: "Seo title", type: string }
+          - { name: metaDescription, label: "Meta description", type: text }
+
+  - name: home
+    label: Home page
+    type: file
+    path: content/pages/home.json
+    format: json
+    fields:
+      - { name: heroTitle, label: "Hero title", type: string }
+      - { name: heroText, label: "Hero text", type: text }
+      - { name: heroImage, label: "Hero image", type: image, options: { path: assets/images/photos, extensions: [jpg, jpeg, png, webp] } }
+      - { name: heroImageAlt, label: "Hero image description", type: string }
+      - { name: seoTitle, label: "SEO title", type: string }
+      - { name: metaDescription, label: "Meta description", type: text }
+      - name: why
+        label: Why choose us
+        type: object
+        list: true
+        fields:
+          - { name: title, label: "Title", type: string }
+          - { name: text, label: "Text", type: text }
+      - name: steps
+        label: How it works
+        type: object
+        list: true
+        fields:
+          - { name: title, label: "Title", type: string }
+          - { name: text, label: "Text", type: text }
+      - name: faq
+        label: Frequently asked questions
+        type: object
+        list: true
+        fields:
+          - { name: question, label: "Question", type: string }
+          - { name: answer, label: "Answer", type: text }
+      - name: ru
+        label: Russian translation (empty field = English is shown)
+        type: object
+        fields:
+          - { name: heroTitle, label: "Hero title", type: string }
+          - { name: heroText, label: "Hero text", type: text }
+          - { name: heroImageAlt, label: "Hero image alt", type: string }
+          - { name: seoTitle, label: "Seo title", type: string }
+          - { name: metaDescription, label: "Meta description", type: text }
+          - name: why
+            label: Why
+            type: object
+            list: true
+            fields:
+              - { name: title, label: "Title", type: string }
+              - { name: text, label: "Text", type: text }
+          - name: steps
+            label: Steps
+            type: object
+            list: true
+            fields:
+              - { name: title, label: "Title", type: string }
+              - { name: text, label: "Text", type: text }
+          - name: faq
+            label: Faq
+            type: object
+            list: true
+            fields:
+              - { name: question, label: "Question", type: string }
+              - { name: answer, label: "Answer", type: text }
+
+  - name: page-yachts
+    label: Yacht Charters page text
+    type: file
+    path: content/pages/yachts.json
+    format: json
+    fields:
+      - { name: title, label: "Page heading", type: string }
+      - { name: subtitle, label: "Sub-heading", type: string }
+      - { name: intro, label: "Introduction", type: text }
+      - { name: seoTitle, label: "SEO title", type: string }
+      - { name: metaDescription, label: "Meta description", type: text }
+      - { name: image, label: "Page image (social sharing)", type: image, options: { path: assets/images/photos, extensions: [jpg, jpeg, png, webp] } }
+      - name: ru
+        label: Russian translation (empty field = English is shown)
+        type: object
+        fields:
+          - { name: title, label: "Title", type: string }
+          - { name: subtitle, label: "Subtitle", type: string }
+          - { name: intro, label: "Intro", type: text }
+          - { name: seoTitle, label: "Seo title", type: string }
+          - { name: metaDescription, label: "Meta description", type: text }
+
+  - name: page-tours
+    label: Tours & Excursions page text
+    type: file
+    path: content/pages/tours.json
+    format: json
+    fields:
+      - { name: title, label: "Page heading", type: string }
+      - { name: subtitle, label: "Sub-heading", type: string }
+      - { name: intro, label: "Introduction", type: text }
+      - { name: seoTitle, label: "SEO title", type: string }
+      - { name: metaDescription, label: "Meta description", type: text }
+      - { name: image, label: "Page image (social sharing)", type: image, options: { path: assets/images/photos, extensions: [jpg, jpeg, png, webp] } }
+      - name: ru
+        label: Russian translation (empty field = English is shown)
+        type: object
+        fields:
+          - { name: title, label: "Title", type: string }
+          - { name: subtitle, label: "Subtitle", type: string }
+          - { name: intro, label: "Intro", type: text }
+          - { name: seoTitle, label: "Seo title", type: string }
+          - { name: metaDescription, label: "Meta description", type: text }
+
+  - name: page-about
+    label: About page
+    type: file
+    path: content/pages/about.json
+    format: json
+    fields:
+      - { name: title, label: "Page heading", type: string }
+      - { name: subtitle, label: "Sub-heading", type: string }
+      - { name: body, label: "Text", type: text }
+      - { name: seoTitle, label: "SEO title", type: string }
+      - { name: metaDescription, label: "Meta description", type: text }
+      - { name: image, label: "Page image (social sharing)", type: image, options: { path: assets/images/photos, extensions: [jpg, jpeg, png, webp] } }
+      - name: ru
+        label: Russian translation (empty field = English is shown)
+        type: object
+        fields:
+          - { name: title, label: "Title", type: string }
+          - { name: subtitle, label: "Subtitle", type: string }
+          - { name: body, label: "Body", type: text }
+          - { name: seoTitle, label: "Seo title", type: string }
+          - { name: metaDescription, label: "Meta description", type: text }
+
+  - name: page-contact
+    label: Contact page
+    type: file
+    path: content/pages/contact.json
+    format: json
+    fields:
+      - { name: title, label: "Page heading", type: string }
+      - { name: subtitle, label: "Sub-heading", type: string }
+      - { name: body, label: "Text", type: text }
+      - { name: seoTitle, label: "SEO title", type: string }
+      - { name: metaDescription, label: "Meta description", type: text }
+      - { name: image, label: "Page image (social sharing)", type: image, options: { path: assets/images/photos, extensions: [jpg, jpeg, png, webp] } }
+      - name: ru
+        label: Russian translation (empty field = English is shown)
+        type: object
+        fields:
+          - { name: title, label: "Title", type: string }
+          - { name: subtitle, label: "Subtitle", type: string }
+          - { name: body, label: "Body", type: text }
+          - { name: seoTitle, label: "Seo title", type: string }
+          - { name: metaDescription, label: "Meta description", type: text }
+
+  - name: site
+    label: Site settings
+    type: file
+    path: content/settings/site.json
+    format: json
+    fields:
+      - { name: siteName, label: "Website name", type: string, required: true }
+      - { name: shortName, label: "Logo text", type: string, required: true }
+      - { name: tagline, label: "Logo tagline", type: string }
+      - { name: siteUrl, label: "Site URL", type: string, required: true }
+      - { name: whatsappNumber, label: "WhatsApp number", type: string, required: true, pattern: { regex: "^[0-9]{8,15}$", message: "Digits only, with country code" } }
+      - { name: phoneDisplay, label: "Phone (display)", type: string }
+      - { name: email, label: "Email", type: string, required: true }
+      - { name: address, label: "Address", type: string }
+      - { name: openingHours, label: "Opening hours", type: string }
+      - { name: languages, label: "Languages", type: string }
+      - { name: mapUrl, label: "Map link", type: string }
+      - name: social
+        label: Social links (empty = hidden)
+        type: object
+        fields:
+          - { name: instagram, label: "Instagram URL", type: string }
+          - { name: youtube, label: "Youtube URL", type: string }
+          - { name: x, label: "X URL", type: string }
+      - { name: logo, label: "Logo (information only; change assets/icons/logo.png)", type: string }
+      - { name: footerText, label: "Footer text", type: text }
+      - { name: defaultTitle, label: "Default page title", type: string, required: true }
+      - { name: defaultDescription, label: "Default description", type: text, required: true }
+      - { name: shareImage, label: "Default social sharing image", type: image, options: { path: assets/images/photos, extensions: [jpg, jpeg, png, webp] } }
+      - { name: gaMeasurementId, label: "Google Analytics ID (empty = off)", type: string }
+      - name: ru
+        label: Russian translation (empty field = English is shown)
+        type: object
+        fields:
+          - { name: tagline, label: "Tagline", type: string }
+          - { name: address, label: "Address", type: string }
+          - { name: openingHours, label: "Opening hours", type: string }
+          - { name: languages, label: "Languages", type: string }
+          - { name: footerText, label: "Footer text", type: text }
+          - { name: defaultTitle, label: "Default title", type: string }
+          - { name: defaultDescription, label: "Default description", type: text }

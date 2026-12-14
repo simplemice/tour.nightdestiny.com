@@ -1,0 +1,85 @@
+{
+  "name": "Phang Nga Bay & James Bond Island Tour",
+  "slug": "phang-nga-bay-james-bond-island-tour",
+  "status": "published",
+  "featured": true,
+  "order": 3,
+  "category": "Shared island tour",
+  "mainImage": "/assets/images/photos/james-bond-island-ko-tapu.jpg",
+  "mainImageAlt": "Ko Tapu, the rock known as James Bond Island",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/phang-nga-bay-longtail.jpg",
+      "alt": "A longtail boat passing limestone islands in Phang Nga Bay"
+    },
+    {
+      "src": "/assets/images/photos/phang-nga-pier-karsts.jpg",
+      "alt": "A small pier facing the limestone islands of Phang Nga Bay"
+    }
+  ],
+  "shortDescription": "Limestone islands, mangroves and Ko Tapu with a local guide.",
+  "description": "A guided day in Phang Nga Bay, north-east of Phuket. The bay is full of steep limestone islands, mangrove channels and sea caves. Ko Tapu, the pillar known as James Bond Island, is the best known sight.\n\nMany routes also stop at the stilt village of Ko Panyi. Tell us what matters most to you and we propose the order of the day.",
+  "duration": "",
+  "groupSize": "Private trip for your group, or ask about joining options",
+  "destinations": [
+    "phang-nga-bay",
+    "james-bond-island"
+  ],
+  "included": [],
+  "excluded": [],
+  "meetingPoint": "",
+  "pickup": "Tell us where you are staying; pickup is confirmed with your quote.",
+  "important": [
+    "Tides affect which caves and channels can be visited.",
+    "The route can change with sea conditions and weather."
+  ],
+  "price": 1900,
+  "pricingType": "per-person",
+  "currency": "THB",
+  "priceNote": "Shared big-boat trip; a private boat is priced per boat. Park fee may be extra.",
+  "seoTitle": "Phang Nga Bay & James Bond Island Tour from Phuket",
+  "metaDescription": "Guided Phang Nga Bay tour from Phuket: Ko Tapu (James Bond Island), limestone islands, mangroves and Ko Panyi village. Request your date.",
+  "ru": {
+    "name": "Тур по заливу Пханг Нга и на остров Джеймса Бонда",
+    "mainImageAlt": "Ко Тапу, скала, известная как остров Джеймса Бонда",
+    "shortDescription": "Известняковые острова, мангры и Ко Тапу вместе с местным гидом.",
+    "description": "День с гидом в заливе Пханг Нга к северо-востоку от Пхукета. Залив полон отвесных известняковых островов, мангровых проток и морских пещер. Самое известное место — скала Ко Тапу, или остров Джеймса Бонда.\n\nМногие маршруты включают деревню на сваях Ко Паньи. Расскажите, что для вас важнее, и мы предложим порядок дня.",
+    "important": [
+      "Доступность пещер и проток зависит от приливов.",
+      "Маршрут может измениться из-за погоды и состояния моря."
+    ],
+    "groupSize": "Частная поездка для вашей компании; можно спросить о групповых вариантах",
+    "pickup": "Напишите, где вы живёте; трансфер подтверждается вместе с ценой.",
+    "seoTitle": "Тур в залив Пханг Нга и на остров Джеймса Бонда с Пхукета",
+    "metaDescription": "Тур с гидом по заливу Пханг Нга с Пхукета: Ко Тапу (остров Джеймса Бонда), известняковые острова, мангры и деревня Ко Паньи. Узнайте о своей дате.",
+    "itinerary": [
+      "Трансфер на восточный причал",
+      "Переход в залив Пханг Нга",
+      "Као Пинг Кан и Ко Тапу",
+      "Пещеры или каноэ, если позволяет прилив",
+      "Обед и возвращение"
+    ],
+    "priceNote": "Групповая поездка на большом судне; частная лодка считается за катер. Сбор нацпарка может оплачиваться отдельно."
+  },
+  "uid": "NDY-003",
+  "tripType": "private-or-shared",
+  "durationTypes": [
+    "full-day"
+  ],
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "sourceNotes": "Published as an enquiry-only listing (price on request). Supplier not yet confirmed. Price source (2026-12-14): https://www.tisland.travel/excursion/james-bond-big-boat (from 1,900)",
+  "illustrativePhotos": false,
+  "imagesVerified": true,
+  "itinerary": [
+    "Transfer to an east-coast pier",
+    "Cruise into Phang Nga Bay",
+    "Khao Phing Kan and Ko Tapu",
+    "Caves or canoeing, tide permitting",
+    "Lunch stop and return"
+  ],
+  "itineraryType": "illustrative",
+  "priceStatus": "indicative"
+}

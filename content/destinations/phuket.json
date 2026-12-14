@@ -1,0 +1,13 @@
+{
+  "name": "Phuket Old Town and viewpoints",
+  "slug": "phuket",
+  "status": "published",
+  "order": 22,
+  "location": "Phuket, Thailand",
+  "latitude": 7.884,
+  "longitude": 98.388,
+  "ru": {
+    "name": "Старый город и смотровые Пхукета",
+    "location": "Пхукет, Таиланд"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "name": "Phuket Sightseeing Tour with a Local Guide",
+  "slug": "phuket-sightseeing-tour",
+  "status": "published",
+  "featured": false,
+  "order": 6,
+  "category": "Land tour",
+  "mainImage": "/assets/images/photos/phuket-chinese-shrine.jpg",
+  "mainImageAlt": "A colourful Chinese shrine in Phuket",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/phuket-old-town-clock-tower.jpg",
+      "alt": "Yellow Sino-Portuguese clock tower building in Phuket Old Town"
+    }
+  ],
+  "shortDescription": "See Phuket’s viewpoints, old town and temples at your own pace.",
+  "description": "A day on land with a local guide. Typical choices are Phuket Old Town, Wat Chalong, the Big Buddha and the southern viewpoints.\n\nSend us your interests and the area you are staying in and we suggest a route.",
+  "duration": "",
+  "groupSize": "Private trip for your group, or ask about joining options",
+  "destinations": [],
+  "included": [],
+  "excluded": [],
+  "meetingPoint": "",
+  "pickup": "Tell us where you are staying; pickup is confirmed with your quote.",
+  "important": [
+    "Temples require covered shoulders and knees."
+  ],
+  "price": 1195,
+  "pricingType": "per-person",
+  "currency": "THB",
+  "priceNote": "Shared half-day city tour; a private guide is priced on request.",
+  "seoTitle": "Private Phuket Sightseeing Tour with a Local Guide",
+  "metaDescription": "Phuket sightseeing with a local guide: Old Town, Wat Chalong, Big Buddha and viewpoints, on a route agreed for your group.",
+  "ru": {
+    "name": "Обзорная экскурсия по Пхукету с местным гидом",
+    "mainImageAlt": "Яркое китайское святилище на Пхукете",
+    "shortDescription": "Смотровые площадки, старый город и храмы Пхукета в вашем темпе.",
+    "description": "День на суше с местным гидом. Чаще всего выбирают Старый город Пхукета, Ват Чалонг, Большого Будду и южные смотровые площадки.\n\nНапишите, что вам интересно и в каком районе вы живёте, и мы предложим маршрут.",
+    "important": [
+      "В храмах нужно прикрывать плечи и колени."
+    ],
+    "groupSize": "Частная поездка для вашей компании; можно спросить о групповых вариантах",
+    "pickup": "Напишите, где вы живёте; трансфер подтверждается вместе с ценой.",
+    "seoTitle": "Обзорная экскурсия по Пхукету с местным гидом | NightDestiny",
+    "metaDescription": "Обзорная экскурсия по Пхукету с местным гидом: Старый город, Ват Чалонг, Большой Будда и смотровые площадки по маршруту для вашей группы.",
+    "itinerary": [
+      "Трансфер из отеля",
+      "Смотровые площадки",
+      "Храм или святилище",
+      "Прогулка по Старому городу",
+      "Возвращение"
+    ],
+    "priceNote": "Групповая обзорная на полдня; частный гид — по запросу."
+  },
+  "uid": "NDY-006",
+  "tripType": "private-or-shared",
+  "durationTypes": [
+    "half-day",
+    "full-day"
+  ],
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "sourceNotes": "Published as an enquiry-only listing (price on request). Supplier not yet confirmed. Price source (2026-12-14): https://bookphukettours.com/product/phuket-city-tour-half-day/ (1,195 / 1,015)",
+  "illustrativePhotos": false,
+  "imagesVerified": true,
+  "itinerary": [
+    "Hotel pickup",
+    "Viewpoints",
+    "A temple or shrine",
+    "Phuket Old Town walk",
+    "Return"
+  ],
+  "itineraryType": "illustrative",
+  "priceStatus": "indicative"
+}

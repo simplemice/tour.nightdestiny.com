@@ -1,0 +1,81 @@
+{
+  "uid": "NDY-029",
+  "name": "James Bond Island Late Tour with Sunset",
+  "slug": "james-bond-island-sunset-tour",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 61,
+  "category": "Sunset cruise",
+  "tripType": "shared",
+  "durationTypes": [
+    "full-day",
+    "evening"
+  ],
+  "mainImage": "/assets/images/photos/ko-tapu-calm-water.jpg",
+  "mainImageAlt": "Ko Tapu rising from calm water in Phang Nga Bay",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/longtails-at-sunset.jpg",
+      "alt": "Longtail boats on the shallows at sunset"
+    }
+  ],
+  "shortDescription": "Visit Phang Nga Bay later in the day and watch the sun drop behind the limestone towers.",
+  "description": "Most boats reach Khao Phing Kan in the late morning. A later programme aims for quieter stops and finishes with sunset over the bay.\n\nThe order of stops follows the tide, and canoeing depends on water levels.",
+  "duration": "",
+  "destinations": [
+    "phang-nga-bay",
+    "james-bond-island"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Late-morning departure",
+    "Caves and lagoons",
+    "Khao Phing Kan and Ko Tapu",
+    "Sunset on the water",
+    "Return"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "National park fee for Ao Phang Nga is usually paid per guest (300 THB adult, 150 THB child at the time of research).",
+    "The route can change with sea conditions, tide and weather."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 4400,
+  "pricingType": "per-person",
+  "currency": "THB",
+  "priceNote": "For a small-group, all-inclusive departure; drinks with alcohol extra.",
+  "priceStatus": "indicative",
+  "seoTitle": "James Bond Island Sunset Tour | NightDestiny",
+  "metaDescription": "Late-day James Bond Island tour from Phuket with sunset in Phang Nga Bay. Small shared group, price per person.",
+  "illustrativePhotos": false,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://phuketsailtours.com/james-bond-sunset-tour-from-phuket/ (from 4,400, max 18, park fees included)",
+  "ru": {
+    "name": "Остров Джеймса Бонда с закатом",
+    "shortDescription": "Залив Пханг Нга во второй половине дня и солнце, уходящее за известняковые башни.",
+    "description": "Большинство катеров приходит на Као Пинг Кан поздним утром. Поздняя программа рассчитана на более тихие остановки и заканчивается закатом в заливе.\n\nПорядок остановок зависит от прилива, каноэ — от уровня воды.",
+    "seoTitle": "Остров Джеймса Бонда на закате | NightDestiny",
+    "metaDescription": "Поздний тур на остров Джеймса Бонда с Пхукета с закатом в заливе. Небольшая группа, цена с человека.",
+    "important": [
+      "Сбор нацпарка Ао Пханг Нга обычно оплачивается за каждого гостя (на момент исследования 300 бат взрослый, 150 бат ребёнок).",
+      "Маршрут может меняться из-за состояния моря, прилива и погоды."
+    ],
+    "itinerary": [
+      "Выход ближе к полудню",
+      "Пещеры и лагуны",
+      "Као Пинг Кан и Ко Тапу",
+      "Закат на воде",
+      "Возвращение"
+    ],
+    "priceNote": "Для малой группы «всё включено»; алкоголь отдельно.",
+    "meetingPoint": "",
+    "mainImageAlt": "Ко Тапу над спокойной водой залива Пханг Нга"
+  }
+}

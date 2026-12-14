@@ -1,0 +1,13 @@
+{
+  "name": "Maiton Island",
+  "slug": "maiton-island",
+  "status": "published",
+  "order": 21,
+  "location": "South-east of Phuket",
+  "latitude": 7.766,
+  "longitude": 98.482,
+  "ru": {
+    "name": "Остров Майтон",
+    "location": "К юго-востоку от Пхукета"
+  }
+}

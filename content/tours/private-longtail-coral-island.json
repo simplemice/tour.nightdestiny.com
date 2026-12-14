@@ -1,0 +1,77 @@
+{
+  "uid": "NDY-018",
+  "name": "Private Longtail Boat to Coral Island",
+  "slug": "private-longtail-coral-island",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 30,
+  "category": "Private boat trip",
+  "tripType": "private",
+  "durationTypes": [
+    "half-day"
+  ],
+  "mainImage": "/assets/images/photos/longtail-bows-clear-water.jpg",
+  "mainImageAlt": "Two longtail boats in clear shallow water",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/white-sand-beach-longtails.jpg",
+      "alt": "Longtail boats along a white sand beach"
+    }
+  ],
+  "shortDescription": "A traditional wooden longtail for your group, from southern Phuket to Coral Island and back.",
+  "description": "The longtail is the slow, simple way to reach Coral Island: open sides, engine noise, sea spray and a landing straight on the sand. It suits a small group that wants a few beach hours without a full tour.\n\nLongtails run from the south of Phuket and only in reasonable sea conditions.",
+  "duration": "",
+  "destinations": [
+    "coral-island"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Meet on the beach or pier in the south",
+    "Crossing to Coral Island",
+    "Beach and snorkelling",
+    "Return at the agreed time"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "Longtail boats are open and can be wet; they are not suitable in rough seas.",
+    "The route can change with sea conditions, tide and weather."
+  ],
+  "meetingPoint": "Rawai area (to be confirmed)",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 2300,
+  "pricingType": "per-boat",
+  "currency": "THB",
+  "priceNote": "Half day, simple boat hire without guide or meals.",
+  "priceStatus": "average",
+  "seoTitle": "Private Longtail Boat Coral Island | NightDestiny",
+  "metaDescription": "Hire a private longtail boat from southern Phuket to Coral Island for a half day of beach and snorkelling. Price on request.",
+  "illustrativePhotos": true,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: market research only, no price source Price source (2026-12-14): https://bookphukettours.com/coral-island-phuket/ (1,500-2,000 per boat return) Average price (2026-12-14) from: https://tigermarinecharter.com/what-is-the-best-yacht-to-choose-for-your-trip-in-phuket/ (1,500–3,000 half day); https://bookphukettours.com/coral-island-phuket/ (1,500–2,000)",
+  "ru": {
+    "name": "Частный лонгтейл на Коралловый остров",
+    "shortDescription": "Традиционная деревянная лодка только для вас: с юга Пхукета на Коралловый остров и обратно.",
+    "description": "Лонгтейл — неспешный и простой способ добраться до Корала: открытые борта, шум мотора, брызги и высадка прямо на песок. Подходит небольшой компании, которой нужно несколько часов на пляже без большой программы.\n\nЛонгтейлы выходят с юга Пхукета и только при спокойном море.",
+    "seoTitle": "Лонгтейл на Коралловый остров | NightDestiny",
+    "metaDescription": "Частный лонгтейл с юга Пхукета на Коралловый остров: полдня пляжа и снорклинга. Цена по запросу.",
+    "important": [
+      "Лонгтейл открытый, возможны брызги; в волну он не подходит.",
+      "Маршрут может меняться из-за состояния моря, прилива и погоды."
+    ],
+    "itinerary": [
+      "Встреча на пляже или причале на юге",
+      "Переход на Коралловый остров",
+      "Пляж и снорклинг",
+      "Возвращение в согласованное время"
+    ],
+    "priceNote": "Полдня, только аренда лодки без гида и питания.",
+    "meetingPoint": "Район Равая (подтверждается)",
+    "mainImageAlt": "Два лонгтейла на прозрачном мелководье"
+  }
+}

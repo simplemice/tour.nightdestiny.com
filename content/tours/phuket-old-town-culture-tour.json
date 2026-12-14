@@ -1,0 +1,83 @@
+{
+  "uid": "NDY-031",
+  "name": "Phuket Old Town Culture Walk with a Guide",
+  "slug": "phuket-old-town-culture-tour",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 70,
+  "category": "Land tour",
+  "tripType": "private-or-shared",
+  "durationTypes": [
+    "half-day"
+  ],
+  "mainImage": "/assets/images/photos/phuket-old-town-clock-tower.jpg",
+  "mainImageAlt": "Yellow Sino-Portuguese clock tower building in Phuket Old Town",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/phuket-old-town-street.jpg",
+      "alt": "A flower-covered shophouse street in Phuket Old Town"
+    },
+    {
+      "src": "/assets/images/photos/phuket-chinese-shrine.jpg",
+      "alt": "A colourful Chinese shrine in Phuket"
+    }
+  ],
+  "shortDescription": "Sino-Portuguese shophouses, shrines and local food on a guided half day in Phuket Town.",
+  "description": "Old Town is where Phuket's tin-era history is easiest to read: painted shophouses, Chinese shrines, small museums and cafés. A local guide explains what you are looking at and where to eat.\n\nThe walking is flat but warm. Temples and shrines expect covered shoulders and knees.",
+  "duration": "",
+  "destinations": [
+    "phuket"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Hotel pickup",
+    "Thalang Road and side lanes",
+    "A shrine and a heritage house",
+    "Local food stop",
+    "Return"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "Dress modestly for temples and shrines.",
+    "Entry fees to houses or museums may be extra."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 1195,
+  "pricingType": "per-person",
+  "currency": "THB",
+  "priceNote": "Indicative for a shared half-day city tour; a private guide is priced on request.",
+  "priceStatus": "indicative",
+  "seoTitle": "Phuket Old Town Tour with Guide | NightDestiny",
+  "metaDescription": "Guided half-day in Phuket Old Town: shophouses, shrines and local food. Private or small group, price on your date.",
+  "illustrativePhotos": false,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://bookphukettours.com/product/phuket-city-tour-half-day/ (1,195 adult / 1,015 child 4-11); https://www.tisland.travel/excursion/royal-city-tour (from 1,500)",
+  "ru": {
+    "name": "Старый город Пхукета с гидом",
+    "shortDescription": "Сино-португальские дома, святилища и местная еда за полдня в Пхукет-тауне.",
+    "description": "В Старом городе легче всего прочитать историю оловянной эпохи Пхукета: расписные дома-лавки, китайские святилища, маленькие музеи и кафе. Местный гид объяснит, что вы видите и где поесть.\n\nМаршрут ровный, но жаркий. В храмах и святилищах нужны закрытые плечи и колени.",
+    "seoTitle": "Старый город Пхукета с гидом | NightDestiny",
+    "metaDescription": "Полдня в Старом городе Пхукета с гидом: дома, святилища и еда. Индивидуально или малой группой.",
+    "important": [
+      "Для храмов одевайтесь скромно.",
+      "Входные билеты в дома и музеи могут оплачиваться отдельно."
+    ],
+    "itinerary": [
+      "Трансфер из отеля",
+      "Улица Таланг и переулки",
+      "Святилище и исторический дом",
+      "Остановка на местную еду",
+      "Возвращение"
+    ],
+    "priceNote": "Ориентир для групповой обзорной экскурсии на полдня; частный гид — по запросу.",
+    "meetingPoint": "",
+    "mainImageAlt": "Жёлтое здание с часовой башней в Старом городе Пхукета"
+  }
+}

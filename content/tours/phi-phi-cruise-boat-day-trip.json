@@ -1,0 +1,81 @@
+{
+  "uid": "NDY-021",
+  "name": "Phi Phi by Cruise Boat: Easy-Paced Day Trip",
+  "slug": "phi-phi-cruise-boat-day-trip",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 41,
+  "category": "Shared island tour",
+  "tripType": "shared",
+  "durationTypes": [
+    "full-day"
+  ],
+  "mainImage": "/assets/images/photos/speedboat-below-phi-phi-cliff.jpg",
+  "mainImageAlt": "A small boat below a tall limestone cliff near Phi Phi",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/phi-phi-leh-cliffs.jpg",
+      "alt": "Green limestone cliffs of Phi Phi Leh from the sea"
+    }
+  ],
+  "shortDescription": "A large, steady boat to Phi Phi for travellers who prefer space and a lower price to speed.",
+  "description": "The big-boat option is slower and gentler than a speedboat, with indoor seating and room to walk about. It suits guests who dislike bumpy rides and families watching the budget.\n\nLarge boats cannot enter Maya Bay, which is seen from the water.",
+  "duration": "",
+  "destinations": [
+    "phi-phi-islands"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Transfer to the pier",
+    "Cruise to Phi Phi",
+    "Maya Bay seen from the water",
+    "Lunch on Phi Phi Don and snorkelling",
+    "Return"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "National park fee for the Phi Phi islands is usually paid per guest (400 THB adult, 200 THB child at the time of research).",
+    "Maya Bay closes every year for recovery, normally 1 August to 30 September, and swimming is not allowed there.",
+    "The route can change with sea conditions, tide and weather."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 1400,
+  "pricingType": "per-person",
+  "currency": "THB",
+  "priceNote": "Economy seat from ฿1,400 (age 11+), children 4–10 from ฿1,250; park fees extra.",
+  "priceStatus": "indicative",
+  "seoTitle": "Phi Phi Big Boat Tour from Phuket | NightDestiny",
+  "metaDescription": "Budget-friendly Phi Phi day trip from Phuket by large cruise boat: steady ride, lunch and snorkelling, price per person.",
+  "illustrativePhotos": false,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://bookphukettours.com/phuket-yacht-charter/ (cruise yacht 1,400 / 1,950 / 2,150 adult; child from 1,250; park fee extra)",
+  "ru": {
+    "name": "Пхи-Пхи на большом корабле",
+    "shortDescription": "Крупное устойчивое судно на Пхи-Пхи для тех, кому простор и цена важнее скорости.",
+    "description": "Большой корабль идёт медленнее и мягче спидбота, есть крытые места и где пройтись. Подходит тем, кто не любит тряску, и семьям с ограниченным бюджетом.\n\nБольшие суда не заходят в Майя Бэй — бухту видно с воды.",
+    "seoTitle": "Пхи-Пхи на большом корабле | NightDestiny",
+    "metaDescription": "Недорогой тур на Пхи-Пхи с Пхукета на большом корабле: мягкий ход, обед и снорклинг, цена с человека.",
+    "important": [
+      "Сбор нацпарка Пхи-Пхи обычно оплачивается за каждого гостя (на момент исследования 400 бат взрослый, 200 бат ребёнок).",
+      "Бухта Майя ежегодно закрывается на восстановление, обычно с 1 августа по 30 сентября; купаться в ней запрещено.",
+      "Маршрут может меняться из-за состояния моря, прилива и погоды."
+    ],
+    "itinerary": [
+      "Трансфер на причал",
+      "Переход на Пхи-Пхи",
+      "Майя Бэй с воды",
+      "Обед на Пхи-Пхи Доне и снорклинг",
+      "Возвращение"
+    ],
+    "priceNote": "Эконом-место от ฿1 400 (с 11 лет), дети 4–10 от ฿1 250; сборы отдельно.",
+    "meetingPoint": "",
+    "mainImageAlt": "Катер под высокой скалой у Пхи-Пхи"
+  }
+}

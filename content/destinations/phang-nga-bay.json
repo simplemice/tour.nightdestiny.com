@@ -1,0 +1,38 @@
+{
+  "name": "Phang Nga Bay",
+  "slug": "phang-nga-bay",
+  "status": "published",
+  "featured": true,
+  "order": 2,
+  "shortDescription": "Hundreds of limestone islands, mangroves and calm green water.",
+  "description": "Phang Nga Bay lies between Phuket and the mainland. Steep limestone islands rise from shallow water, with mangrove forest along the edges. Part of it is protected as Ao Phang Nga National Park.\n\nThe water is usually calmer than on the open west side, which makes the bay a comfortable choice for families.",
+  "activities": [
+    "Cruising between the limestone islands",
+    "Canoeing into sea caves, where tides allow",
+    "Visiting the stilt village of Ko Panyi",
+    "Seeing Ko Tapu (James Bond Island)"
+  ],
+  "location": "Between Phuket and Phang Nga province, north-east of Phuket",
+  "seasonNote": "Tide times decide which caves and channels are reachable.",
+  "relatedYachts": [],
+  "relatedTours": [],
+  "seoTitle": "Phang Nga Bay Tours from Phuket by Boat",
+  "metaDescription": "Phang Nga Bay: limestone islands, mangroves, sea caves and Ko Panyi. Guided tours arranged from Phuket for your group.",
+  "ru": {
+    "name": "Залив Пханг Нга",
+    "shortDescription": "Сотни известняковых островов, мангры и спокойная зелёная вода.",
+    "description": "Залив Пханг Нга лежит между Пхукетом и материком. Из мелководья поднимаются отвесные известняковые острова, по берегам растут мангровые леса. Часть залива охраняется как национальный парк Ао Пханг Нга.\n\nВода здесь обычно спокойнее, чем на открытой западной стороне, поэтому залив удобен для семей.",
+    "activities": [
+      "Прогулка между известняковыми островами",
+      "Заход в морские пещеры на каноэ, когда позволяет прилив",
+      "Деревня на сваях Ко Паньи",
+      "Вид на Ко Тапу (остров Джеймса Бонда)"
+    ],
+    "location": "Между Пхукетом и провинцией Пханг Нга, к северо-востоку от Пхукета",
+    "seasonNote": "От приливов зависит, в какие пещеры и протоки можно попасть.",
+    "seoTitle": "Залив Пханг Нга: туры с Пхукета на лодке",
+    "metaDescription": "Залив Пханг Нга: известняковые острова, мангры, морские пещеры и Ко Паньи. Туры с гидом с Пхукета для вашей группы."
+  },
+  "latitude": 8.27,
+  "longitude": 98.5
+}

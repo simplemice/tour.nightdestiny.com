@@ -1,0 +1,80 @@
+{
+  "uid": "NDY-022",
+  "name": "Racha and Coral Islands Group Day Trip",
+  "slug": "racha-coral-islands-shared-tour",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 42,
+  "category": "Shared island tour",
+  "tripType": "shared",
+  "durationTypes": [
+    "full-day"
+  ],
+  "mainImage": "/assets/images/photos/longtails-emerald-lagoon.jpg",
+  "mainImageAlt": "Longtail boats in an emerald lagoon below a limestone wall",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/white-sand-beach-longtails.jpg",
+      "alt": "Longtail boats along a white sand beach"
+    }
+  ],
+  "shortDescription": "Two southern islands in one shared day: clear snorkelling water at Racha and beach time on Coral.",
+  "description": "The southern route is a short, popular alternative to Phi Phi. Racha Yai is known for clarity and pale sand, Coral Island for an easy beach with activities.\n\nNeither island is in a marine national park, which keeps extra charges low.",
+  "duration": "",
+  "destinations": [
+    "racha-islands",
+    "coral-island"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Transfer to the pier",
+    "Speedboat to Racha Yai",
+    "Snorkelling and beach",
+    "Coral Island stop",
+    "Return"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "The route can change with sea conditions, tide and weather.",
+    "Seas are usually calmer from November to April; in May to October some departures change or are cancelled."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 1500,
+  "pricingType": "per-person",
+  "currency": "THB",
+  "priceNote": "Children from about ฿1,400; transfer area and boat type change the price.",
+  "priceStatus": "indicative",
+  "seoTitle": "Racha & Coral Island Tour Phuket | NightDestiny",
+  "metaDescription": "Shared day trip from Phuket to Racha and Coral islands: snorkelling and beach time, price per person.",
+  "illustrativePhotos": true,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://mangotravel.net/tours/racha-coral/ (1,500 / 1,400); https://www.tisland.travel/excursion/racha-and-coral-islands (from 1,300)",
+  "ru": {
+    "name": "Острова Рача и Корал: групповой тур",
+    "shortDescription": "Два южных острова за один день: прозрачная вода для снорклинга на Раче и пляж на Корале.",
+    "description": "Южный маршрут — короткая и популярная альтернатива Пхи-Пхи. Рача Яй известен прозрачной водой и светлым песком, Коралловый остров — удобным пляжем с развлечениями.\n\nОба острова не входят в морские нацпарки, поэтому доплат немного.",
+    "seoTitle": "Тур на Рачу и Корал с Пхукета | NightDestiny",
+    "metaDescription": "Групповой тур с Пхукета на острова Рача и Корал: снорклинг и пляж, цена с человека.",
+    "important": [
+      "Маршрут может меняться из-за состояния моря, прилива и погоды.",
+      "С ноября по апрель море обычно спокойнее; с мая по октябрь часть выходов переносят или отменяют."
+    ],
+    "itinerary": [
+      "Трансфер на причал",
+      "Спидбот на Рача Яй",
+      "Снорклинг и пляж",
+      "Остановка на Коралловом острове",
+      "Возвращение"
+    ],
+    "priceNote": "Дети примерно от ฿1 400; цена зависит от района трансфера и катера.",
+    "meetingPoint": "",
+    "mainImageAlt": "Лонгтейлы в изумрудной лагуне под скалой"
+  }
+}

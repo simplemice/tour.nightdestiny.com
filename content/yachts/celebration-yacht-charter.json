@@ -1,0 +1,74 @@
+{
+  "uid": "NDY-011",
+  "name": "Celebration Yacht Charter in Phuket",
+  "slug": "celebration-yacht-charter",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 14,
+  "category": "Motor yacht",
+  "tripType": "private",
+  "durationTypes": [
+    "half-day",
+    "evening"
+  ],
+  "mainImage": "/assets/images/photos/partner-yacht-rental-phuket-012.jpg",
+  "mainImageAlt": "Champagne and strawberries on a yacht deck",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/partner-yacht-rental-phuket-011.jpg",
+      "alt": "Champagne and strawberries on a yacht deck"
+    },
+    {
+      "src": "/assets/images/photos/partner-tigermarinecharter-049.jpg",
+      "alt": "Champagne and strawberries on a yacht deck"
+    }
+  ],
+  "shortDescription": "A private boat for a birthday, proposal, anniversary or team party, with the details planned in advance.",
+  "description": "A boat turns a celebration into its own event. We help choose a vessel that suits the number of guests and the mood, from a quiet proposal at anchor to a livelier group afternoon.\n\nDecorations, cake, photographer, music and drinks are arranged only when the chosen boat allows them, and are listed separately in your quote.",
+  "duration": "",
+  "destinations": [
+    "coral-island"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "The boat is offered for your date from a partner fleet; you see its photos, specification and terms before you confirm.",
+    "Ask before bringing your own drinks: many boats charge corkage or do not allow it.",
+    "Seas are usually calmer from November to April; in May to October some departures change or are cancelled."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 30000,
+  "pricingType": "per-yacht",
+  "currency": "THB",
+  "priceNote": "Half day or sunset; decoration and catering extra.",
+  "priceStatus": "average",
+  "seoTitle": "Party Yacht Charter Phuket | NightDestiny",
+  "metaDescription": "Private yacht for birthdays, proposals and celebrations in Phuket. Decoration, catering and photographer quoted on request.",
+  "illustrativePhotos": true,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: market research only, no price source Price source (2026-12-14): https://henleyvoyages.com/destinations/coral-island/ (Coral Island + Promthep sunset 4 h, motor yacht 22,000) Average price (2026-12-14) from: https://henleyvoyages.com/destinations/coral-island/ (22,000); https://www.yacht-rental-phuket.com/yachts/ (33,900); https://bluevoyagethailand.com/en/phuket-catamaran-charter/ (35,000)",
+  "ru": {
+    "name": "Яхта для праздника на Пхукете",
+    "shortDescription": "Частная лодка для дня рождения, предложения, годовщины или корпоратива с заранее продуманными деталями.",
+    "description": "На воде праздник становится отдельным событием. Поможем выбрать судно под число гостей и настроение: от тихого предложения на якоре до шумного дня компанией.\n\nУкрашения, торт, фотограф, музыка и напитки организуются, только если это позволяет выбранная лодка, и указываются в расчёте отдельно.",
+    "seoTitle": "Яхта для праздника на Пхукете | NightDestiny",
+    "metaDescription": "Частная яхта для дня рождения, предложения руки и праздника на Пхукете. Декор, еда и фотограф по запросу.",
+    "important": [
+      "Лодку на вашу дату подбираем у партнёров; фото, характеристики и условия вы увидите до подтверждения.",
+      "Уточняйте заранее про свои напитки: многие лодки берут пробковый сбор или запрещают их.",
+      "С ноября по апрель море обычно спокойнее; с мая по октябрь часть выходов переносят или отменяют."
+    ],
+    "itinerary": [],
+    "priceNote": "Полдня или закат; декор и еда отдельно.",
+    "meetingPoint": "",
+    "mainImageAlt": "Шампанское и клубника на палубе яхты"
+  }
+}

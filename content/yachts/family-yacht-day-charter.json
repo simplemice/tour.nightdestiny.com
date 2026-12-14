@@ -1,0 +1,84 @@
+{
+  "uid": "NDY-010",
+  "name": "Family Yacht Day Charter to Coral Island",
+  "slug": "family-yacht-day-charter",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 13,
+  "category": "Motor yacht",
+  "tripType": "private",
+  "durationTypes": [
+    "half-day",
+    "full-day"
+  ],
+  "mainImage": "/assets/images/photos/partner-tigermarinecharter-038.jpg",
+  "mainImageAlt": "Families relaxing on the deck of a power catamaran",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/partner-yacht-rental-phuket-009.jpg",
+      "alt": "Families relaxing on the deck of a power catamaran"
+    },
+    {
+      "src": "/assets/images/photos/partner-yacht-rental-phuket-004.jpg",
+      "alt": "Families relaxing on the deck of a power catamaran"
+    }
+  ],
+  "shortDescription": "An easy private day for families: a short crossing, shallow swimming and shade on board.",
+  "description": "Coral Island (Koh Hey) is one of the closest islands to Phuket, which keeps the crossing short for children. The day can be kept simple: beach time, a swim close to the boat, lunch in the shade and an early return.\n\nTell us the children's ages so we can check life jacket sizes, shade, railings and a cabin for naps before suggesting a boat.",
+  "duration": "",
+  "destinations": [
+    "coral-island"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Relaxed departure after breakfast",
+    "Beach and shallow swimming at Coral Island",
+    "Lunch in the shade",
+    "Early return"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "The boat is offered for your date from a partner fleet; you see its photos, specification and terms before you confirm.",
+    "Seas are usually calmer from November to April; in May to October some departures change or are cancelled.",
+    "Children must be supervised by their own adults on board and in the water."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 31000,
+  "pricingType": "per-yacht",
+  "currency": "THB",
+  "priceNote": "Half day to Coral Island.",
+  "priceStatus": "average",
+  "seoTitle": "Family Yacht Charter Phuket | NightDestiny",
+  "metaDescription": "Private family boat day to Coral Island from Phuket: short crossing, shallow swimming, shade and child life jackets on request.",
+  "illustrativePhotos": true,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: market research only, no price source Price source (2026-12-14): https://henleyvoyages.com/destinations/coral-island/ (morning charter from 24,000) Average price (2026-12-14) from: https://henleyvoyages.com/destinations/coral-island/ (24,000); https://www.yacht-rental-phuket.com/yachts/ (33,900); https://bluevoyagethailand.com/en/our-yacht/ (34,500)",
+  "ru": {
+    "name": "Семейный день на яхте на Коралловый остров",
+    "shortDescription": "Спокойный частный день для семьи: короткий переход, купание на мелководье и тень на борту.",
+    "description": "Коралловый остров (Ко Хэй) — один из ближайших к Пхукету, поэтому дорога не утомляет детей. День может быть простым: пляж, купание у лодки, обед в тени и раннее возвращение.\n\nНапишите возраст детей: перед подбором лодки проверим размеры жилетов, тень, ограждения и каюту для сна.",
+    "seoTitle": "Семейная яхта на Пхукете | NightDestiny",
+    "metaDescription": "Семейный день на яхте на Коралловый остров: короткий переход, мелководье, тень и детские жилеты по запросу.",
+    "important": [
+      "Лодку на вашу дату подбираем у партнёров; фото, характеристики и условия вы увидите до подтверждения.",
+      "С ноября по апрель море обычно спокойнее; с мая по октябрь часть выходов переносят или отменяют.",
+      "Дети на борту и в воде должны находиться под присмотром своих взрослых."
+    ],
+    "itinerary": [
+      "Неспешный выход после завтрака",
+      "Пляж и мелководье на Коралловом острове",
+      "Обед в тени",
+      "Раннее возвращение"
+    ],
+    "priceNote": "Полдня на Коралловый остров.",
+    "meetingPoint": "",
+    "mainImageAlt": "Отдых на палубе моторного катамарана"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "James Bond Island (Ko Tapu)",
+  "slug": "james-bond-island",
+  "status": "published",
+  "featured": true,
+  "order": 3,
+  "shortDescription": "The slender limestone pillar of Phang Nga Bay, seen in a 1974 Bond film.",
+  "description": "Ko Tapu is a narrow limestone rock standing just off Khao Phing Kan in Phang Nga Bay. It became known as James Bond Island after The Man with the Golden Gun (1974).\n\nThe visit itself is short, so it is normally combined with other stops in the bay. The pier and beach get crowded in the late morning.",
+  "activities": [
+    "Photographs of Ko Tapu from Khao Phing Kan",
+    "Combining the stop with Ko Panyi and the bay’s caves"
+  ],
+  "location": "Ao Phang Nga National Park",
+  "seasonNote": "National park fees apply at the island; your quote states whether they are included.",
+  "relatedYachts": [],
+  "relatedTours": [],
+  "seoTitle": "James Bond Island (Ko Tapu) Tour from Phuket",
+  "metaDescription": "Ko Tapu in Phang Nga Bay: what to see, park fees and how we combine it with other stops on a tour from Phuket.",
+  "ru": {
+    "name": "Остров Джеймса Бонда (Ко Тапу)",
+    "shortDescription": "Тонкая известняковая скала в заливе Пханг Нга из фильма о Бонде 1974 года.",
+    "description": "Ко Тапу — узкая известняковая скала рядом с островом Кхао Пхинг Кан в заливе Пханг Нга. Островом Джеймса Бонда её стали называть после фильма «Человек с золотым пистолетом» (1974).\n\nСам визит короткий, поэтому его обычно совмещают с другими остановками в заливе. Ближе к полудню на пирсе и пляже людно.",
+    "activities": [
+      "Фотографии Ко Тапу с острова Кхао Пхинг Кан",
+      "Совмещение с Ко Паньи и пещерами залива"
+    ],
+    "location": "Национальный парк Ао Пханг Нга",
+    "seasonNote": "На острове взимается сбор национального парка; в расчёте указано, включён ли он.",
+    "seoTitle": "Остров Джеймса Бонда (Ко Тапу): тур с Пхукета",
+    "metaDescription": "Ко Тапу в заливе Пханг Нга: что посмотреть, сбор парка и с чем мы совмещаем остановку в туре с Пхукета."
+  },
+  "latitude": 8.27,
+  "longitude": 98.5
+}

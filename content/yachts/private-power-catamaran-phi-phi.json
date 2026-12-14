@@ -1,0 +1,85 @@
+{
+  "uid": "NDY-016",
+  "name": "Private Power Catamaran to Phi Phi",
+  "slug": "private-power-catamaran-phi-phi",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 22,
+  "category": "Power catamaran",
+  "tripType": "private",
+  "durationTypes": [
+    "full-day"
+  ],
+  "mainImage": "/assets/images/photos/partner-tigermarinecharter-047.jpg",
+  "mainImageAlt": "Power catamaran under way",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/partner-tigermarinecharter-048.jpg",
+      "alt": "Power catamaran under way"
+    },
+    {
+      "src": "/assets/images/photos/partner-tigermarinecharter-021.jpg",
+      "alt": "Power catamaran under way"
+    }
+  ],
+  "shortDescription": "A long, comfortable private day to Phi Phi on a motor catamaran, with room to move on the way.",
+  "description": "The crossing to Phi Phi is part of the day. A power catamaran trades speed for space and steadiness, so plan for a long outing of around ten hours and an early start.\n\nIf you would rather spend less time travelling and more at the islands, a private speedboat is the alternative.",
+  "duration": "",
+  "destinations": [
+    "phi-phi-islands"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Early departure",
+    "Crossing to Phi Phi (about three hours each way on a slower catamaran)",
+    "Phi Phi Leh views and swimming",
+    "Return in the afternoon"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "The boat is offered for your date from a partner fleet; you see its photos, specification and terms before you confirm.",
+    "National park fee for the Phi Phi islands is usually paid per guest (400 THB adult, 200 THB child at the time of research).",
+    "Maya Bay closes every year for recovery, normally 1 August to 30 September, and swimming is not allowed there.",
+    "Seas are usually calmer from November to April; in May to October some departures change or are cancelled."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 84000,
+  "pricingType": "per-boat",
+  "currency": "THB",
+  "priceNote": "8-hour day; long routes may add a fuel surcharge.",
+  "priceStatus": "average",
+  "seoTitle": "Private Catamaran to Phi Phi from Phuket | NightDestiny",
+  "metaDescription": "Private power catamaran charter from Phuket to Phi Phi: stable and spacious, about ten hours. Fuel and park fees may be extra.",
+  "illustrativePhotos": true,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://phuketislandcharters.com/product/fortuna-motor-catamaran/ (85,000 THB + fuel, about 10 h from Chalong, park fee not included) Average price (2026-12-14) from: https://tigermarinecharter.com/leopard-40-power-catamaran-shibuli/ (73,000); https://tigermarinecharter.com/sanyati-51ft-leopard-power-catamaran/ (83,000); https://tigermarinecharter.com/leopard-53-power-catamaran-zambezia/ (93,000); https://phuketislandcharters.com/product/fortuna-motor-catamaran/ (85,000)",
+  "ru": {
+    "name": "Частный моторный катамаран на Пхи-Пхи",
+    "shortDescription": "Долгий комфортный день на Пхи-Пхи на моторном катамаране, где есть где расположиться в пути.",
+    "description": "Переход на Пхи-Пхи — часть дня. Моторный катамаран уступает в скорости, но выигрывает в просторе и устойчивости, поэтому рассчитывайте примерно на десять часов и ранний старт.\n\nЕсли хочется меньше идти и больше быть на островах, выбирайте частный спидбот.",
+    "seoTitle": "Катамаран на Пхи-Пхи с Пхукета | NightDestiny",
+    "metaDescription": "Частный моторный катамаран с Пхукета на Пхи-Пхи: устойчивый и просторный, около 10 часов. Топливо и сборы отдельно.",
+    "important": [
+      "Лодку на вашу дату подбираем у партнёров; фото, характеристики и условия вы увидите до подтверждения.",
+      "Сбор нацпарка Пхи-Пхи обычно оплачивается за каждого гостя (на момент исследования 400 бат взрослый, 200 бат ребёнок).",
+      "Бухта Майя ежегодно закрывается на восстановление, обычно с 1 августа по 30 сентября; купаться в ней запрещено.",
+      "С ноября по апрель море обычно спокойнее; с мая по октябрь часть выходов переносят или отменяют."
+    ],
+    "itinerary": [
+      "Ранний выход",
+      "Переход к Пхи-Пхи (около трёх часов в одну сторону)",
+      "Виды Пхи-Пхи Ле и купание",
+      "Возвращение во второй половине дня"
+    ],
+    "priceNote": "8 часов; на дальние маршруты возможна доплата за топливо.",
+    "meetingPoint": "",
+    "mainImageAlt": "Моторный катамаран на ходу"
+  }
+}

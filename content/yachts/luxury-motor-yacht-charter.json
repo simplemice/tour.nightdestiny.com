@@ -1,0 +1,85 @@
+{
+  "uid": "NDY-008",
+  "name": "Luxury Motor Yacht Charter from Phuket",
+  "slug": "luxury-motor-yacht-charter",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 11,
+  "category": "Motor yacht",
+  "tripType": "private",
+  "durationTypes": [
+    "full-day"
+  ],
+  "mainImage": "/assets/images/photos/partner-yacht-rental-phuket-005.jpg",
+  "mainImageAlt": "Large motor yacht under way",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/partner-yacht-rental-phuket-004.jpg",
+      "alt": "Large motor yacht under way"
+    },
+    {
+      "src": "/assets/images/photos/partner-yacht-rental-phuket-011.jpg",
+      "alt": "Large motor yacht under way"
+    }
+  ],
+  "shortDescription": "A larger crewed motor yacht with shaded lounging space for a full day to Phi Phi or Phang Nga Bay.",
+  "description": "For a day when comfort matters as much as the destination. Larger motor yachts offer shaded saloon and deck space, cabins to change and rest in, and a crew that looks after service on board.\n\nPhi Phi and Phang Nga Bay are both long runs at displacement speed, so we match the route to the boat. Ask about dining, water toys and decorations; what is possible depends on the yacht.",
+  "duration": "",
+  "destinations": [
+    "phi-phi-islands",
+    "phang-nga-bay"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Welcome aboard and safety briefing",
+    "Cruise to the chosen island group",
+    "Swimming and time at anchor",
+    "Lunch and afternoon cruise back"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "The boat is offered for your date from a partner fleet; you see its photos, specification and terms before you confirm.",
+    "Seas are usually calmer from November to April; in May to October some departures change or are cancelled.",
+    "National park fees may apply depending on the route; the quote states whether they are included."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 110000,
+  "pricingType": "per-yacht",
+  "currency": "THB",
+  "priceNote": "58–80 ft motor yacht, full day.",
+  "priceStatus": "average",
+  "seoTitle": "Luxury Yacht Charter Phuket | NightDestiny",
+  "metaDescription": "Luxury motor yacht charter from Phuket to Phi Phi or Phang Nga Bay. Crewed, private, with the price confirmed for your date.",
+  "illustrativePhotos": true,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://www.henleyvoyages.com/fleet/motor-yachts/ (70 ft, up to 16 guests, from 99,000 THB/day); https://mangotravel.net/yachts/ (80-89 ft, from 110,000 THB per 4 h) Average price (2026-12-14) from: https://royalphuketmarina.com/private-yacht-charters/ (89,000 / 89,900); https://www.yacht-rental-phuket.com/yachts/ (58–70 ft 90,000–149,000); https://bluevoyagethailand.com/en/our-yacht/mayavee/ (150,000+)",
+  "ru": {
+    "name": "Роскошная моторная яхта с Пхукета",
+    "shortDescription": "Большая моторная яхта с экипажем и тенистыми зонами отдыха на целый день к Пхи-Пхи или в залив Пханг Нга.",
+    "description": "Для дня, когда комфорт важен не меньше самого направления. На больших моторных яхтах есть тенистый салон и палуба, каюты для отдыха и экипаж, отвечающий за сервис.\n\nДо Пхи-Пхи и залива Пханг Нга путь неблизкий, поэтому маршрут подбираем под лодку. Спросите о меню, водных развлечениях и украшениях: возможности зависят от яхты.",
+    "seoTitle": "Аренда люкс-яхты на Пхукете | NightDestiny",
+    "metaDescription": "Роскошная моторная яхта с Пхукета на Пхи-Пхи или в залив Пханг Нга: экипаж, только ваша компания, цена на вашу дату.",
+    "important": [
+      "Лодку на вашу дату подбираем у партнёров; фото, характеристики и условия вы увидите до подтверждения.",
+      "С ноября по апрель море обычно спокойнее; с мая по октябрь часть выходов переносят или отменяют.",
+      "В зависимости от маршрута возможен сбор нацпарка; в расчёте указано, включён ли он."
+    ],
+    "itinerary": [
+      "Встреча на борту и инструктаж",
+      "Переход к выбранной группе островов",
+      "Купание и отдых на якоре",
+      "Обед и дневной переход обратно"
+    ],
+    "priceNote": "Моторная яхта 58–80 футов, целый день.",
+    "meetingPoint": "",
+    "mainImageAlt": "Большая моторная яхта на ходу"
+  },
+  "guests": 16
+}

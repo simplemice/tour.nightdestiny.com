@@ -1,0 +1,75 @@
+{
+  "uid": "NDY-023",
+  "name": "Coral Island Half-Day Trip",
+  "slug": "coral-island-half-day",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 43,
+  "category": "Shared island tour",
+  "tripType": "shared",
+  "durationTypes": [
+    "half-day"
+  ],
+  "mainImage": "/assets/images/photos/longtails-beach-green-hills.jpg",
+  "mainImageAlt": "Longtail boats on a beach below green hills",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/speedboats-off-sandy-bay.jpg",
+      "alt": "Speedboats off a long sandy bay"
+    }
+  ],
+  "shortDescription": "A few hours of beach and shallow water close to Phuket, leaving half of the day free.",
+  "description": "Koh Hey, known as Coral Island, is the quickest island escape from Phuket. Come for swimming, a lounger in the shade and optional water sports.\n\nChoose a morning or afternoon departure if the operator offers both.",
+  "duration": "",
+  "destinations": [
+    "coral-island"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Transfer to the pier",
+    "Short crossing to Coral Island",
+    "Free time on the beach",
+    "Return"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "The route can change with sea conditions, tide and weather."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 1100,
+  "pricingType": "per-person",
+  "currency": "THB",
+  "priceNote": "Transfers from some areas and beach services are extra.",
+  "priceStatus": "indicative",
+  "seoTitle": "Coral Island Half-Day Tour | NightDestiny",
+  "metaDescription": "Half-day trip from Phuket to Coral Island (Koh Hey): beach, swimming and snorkelling. Price per person.",
+  "illustrativePhotos": true,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://www.tisland.travel/excursion/coral-island-half-day (from 1,100); https://phuket-yacht-tour.com/en/excursions/coral-rawai/ (2,000 / 1,800 incl. transfers and lunch, from Rawai)",
+  "ru": {
+    "name": "Коралловый остров на полдня",
+    "shortDescription": "Несколько часов пляжа и мелководья рядом с Пхукетом — вторая половина дня свободна.",
+    "description": "Ко Хэй, он же Коралловый остров, — самый быстрый островной побег с Пхукета: купание, лежак в тени и водные развлечения по желанию.\n\nЕсли оператор предлагает, можно выбрать утренний или дневной выход.",
+    "seoTitle": "Коралловый остров на полдня | NightDestiny",
+    "metaDescription": "Поездка на полдня с Пхукета на Коралловый остров: пляж, купание и снорклинг. Цена с человека.",
+    "important": [
+      "Маршрут может меняться из-за состояния моря, прилива и погоды."
+    ],
+    "itinerary": [
+      "Трансфер на причал",
+      "Короткий переход на остров",
+      "Свободное время на пляже",
+      "Возвращение"
+    ],
+    "priceNote": "Трансфер из части районов и услуги на пляже оплачиваются отдельно.",
+    "meetingPoint": "",
+    "mainImageAlt": "Лонгтейлы на пляже под зелёными холмами"
+  }
+}

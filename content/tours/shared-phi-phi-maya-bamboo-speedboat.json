@@ -1,0 +1,85 @@
+{
+  "uid": "NDY-020",
+  "name": "Phi Phi, Maya Bay and Bamboo Island Speedboat Tour",
+  "slug": "shared-phi-phi-maya-bamboo-speedboat",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 40,
+  "category": "Shared island tour",
+  "tripType": "shared",
+  "durationTypes": [
+    "full-day"
+  ],
+  "mainImage": "/assets/images/photos/maya-bay-turquoise-water.jpg",
+  "mainImageAlt": "Turquoise water and cliffs at Maya Bay, Phi Phi Leh",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/speedboat-below-phi-phi-cliff.jpg",
+      "alt": "A small boat below a tall limestone cliff near Phi Phi"
+    },
+    {
+      "src": "/assets/images/photos/speedboat-andaman-cliffs.jpg",
+      "alt": "A speedboat running past limestone cliffs in the Andaman Sea"
+    }
+  ],
+  "shortDescription": "The classic shared day from Phuket: Maya Bay, Pileh Lagoon, lunch on Phi Phi Don and the sand of Bamboo Island.",
+  "description": "You join other travellers on a speedboat for the best-known islands in the Andaman Sea. It is a busy, full day with several short stops rather than long ones.\n\nBoat size, group limit, pier and what is included differ between operators, so the confirmation names them before you pay.",
+  "duration": "",
+  "destinations": [
+    "phi-phi-islands"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Hotel pickup or meet at the pier",
+    "Maya Bay and Pileh Lagoon",
+    "Lunch on Phi Phi Don",
+    "Snorkelling and Bamboo Island",
+    "Return to Phuket"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "Maya Bay closes every year for recovery, normally 1 August to 30 September, and swimming is not allowed there.",
+    "National park fee for the Phi Phi islands is usually paid per guest (400 THB adult, 200 THB child at the time of research).",
+    "Seas are usually calmer from November to April; in May to October some departures change or are cancelled."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 2300,
+  "pricingType": "per-person",
+  "currency": "THB",
+  "priceNote": "Children about 4–10 from ฿2,000. Boat size, pier and inclusions change the price.",
+  "priceStatus": "indicative",
+  "seoTitle": "Phi Phi & Maya Bay Tour from Phuket | NightDestiny",
+  "metaDescription": "Shared speedboat day trip from Phuket to Phi Phi, Maya Bay and Bamboo Island. Price per person, confirmed for your date.",
+  "illustrativePhotos": false,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://mangotravel.net/tours/phi-phi-bamboo/ (2,300 adult / 2,000 child); https://phuketislandcharters.com/product/phi-phi-bamboo-rang-yai-shared-day-trip/ (2,800 / 2,500 incl. lunch and park fees); https://getyourtrip.asia/phuket/tour/ostrova-phi-phi-ekskursiya/ (1,700-2,700 adult)",
+  "ru": {
+    "name": "Пхи-Пхи, Майя Бэй и Бамбу на спидботе",
+    "shortDescription": "Классический групповой день с Пхукета: Майя Бэй, лагуна Пиле, обед на Пхи-Пхи Доне и песок острова Бамбу.",
+    "description": "Вы присоединяетесь к другим путешественникам на спидботе и идёте к самым известным островам Андаманского моря. День насыщенный: несколько коротких остановок вместо долгих.\n\nРазмер катера, лимит группы, причал и состав услуг у операторов разные, поэтому всё это называется в подтверждении до оплаты.",
+    "seoTitle": "Тур на Пхи-Пхи и Майя Бэй с Пхукета | NightDestiny",
+    "metaDescription": "Групповой тур на спидботе с Пхукета: Пхи-Пхи, Майя Бэй и остров Бамбу. Цена с человека на вашу дату.",
+    "important": [
+      "Бухта Майя ежегодно закрывается на восстановление, обычно с 1 августа по 30 сентября; купаться в ней запрещено.",
+      "Сбор нацпарка Пхи-Пхи обычно оплачивается за каждого гостя (на момент исследования 400 бат взрослый, 200 бат ребёнок).",
+      "С ноября по апрель море обычно спокойнее; с мая по октябрь часть выходов переносят или отменяют."
+    ],
+    "itinerary": [
+      "Трансфер из отеля или встреча на причале",
+      "Майя Бэй и лагуна Пиле",
+      "Обед на Пхи-Пхи Доне",
+      "Снорклинг и остров Бамбу",
+      "Возвращение на Пхукет"
+    ],
+    "priceNote": "Дети примерно 4–10 лет от ฿2 000. Цена зависит от катера, причала и состава услуг.",
+    "meetingPoint": "",
+    "mainImageAlt": "Бирюзовая вода и скалы в бухте Майя на Пхи-Пхи Ле"
+  }
+}

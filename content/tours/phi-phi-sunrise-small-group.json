@@ -1,0 +1,81 @@
+{
+  "uid": "NDY-024",
+  "name": "Small-Group Phi Phi Sunrise Speedboat",
+  "slug": "phi-phi-sunrise-small-group",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 50,
+  "category": "Premium excursion",
+  "tripType": "shared",
+  "durationTypes": [
+    "full-day"
+  ],
+  "mainImage": "/assets/images/photos/maya-bay-through-palms.jpg",
+  "mainImageAlt": "Cliffs around a bay seen through beach plants",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/maya-bay-turquoise-water.jpg",
+      "alt": "Turquoise water and cliffs at Maya Bay, Phi Phi Leh"
+    }
+  ],
+  "shortDescription": "An early start and a limited group, to reach Phi Phi before most day boats arrive.",
+  "description": "The point of this trip is timing. Leaving early means calmer water, softer light and fewer boats at the first stops.\n\nOperators cap these departures at around 18 to 24 guests; the exact limit and how early you leave are confirmed with the booking. Expect a very early pickup.",
+  "duration": "",
+  "destinations": [
+    "phi-phi-islands"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Very early pickup",
+    "Maya Bay before the crowds",
+    "Pileh Lagoon and snorkelling",
+    "Lunch and Bamboo Island",
+    "Return"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "National park fee for the Phi Phi islands is usually paid per guest (400 THB adult, 200 THB child at the time of research).",
+    "Maya Bay closes every year for recovery, normally 1 August to 30 September, and swimming is not allowed there.",
+    "Seas are usually calmer from November to April; in May to October some departures change or are cancelled."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 2700,
+  "pricingType": "per-person",
+  "currency": "THB",
+  "priceNote": "For a group of up to about 24. Smaller all-inclusive departures cost considerably more.",
+  "priceStatus": "indicative",
+  "seoTitle": "Phi Phi Sunrise Tour, Small Group | NightDestiny",
+  "metaDescription": "Early small-group speedboat from Phuket to Phi Phi: fewer boats at the first stops, limited seats, price per person.",
+  "illustrativePhotos": false,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://getyourtrip.asia/phuket/tour/phi-phi-sunrise-small-group/ (2,700 / 2,300, max 24); https://simbaseatrips.com/tours/phi-phi-sunrise-tour/ (from 5,580 all-inclusive, max 18)",
+  "ru": {
+    "name": "Пхи-Пхи на рассвете малой группой",
+    "shortDescription": "Ранний старт и небольшая группа, чтобы прийти на Пхи-Пхи раньше большинства катеров.",
+    "description": "Главное здесь — время. Ранний выход даёт спокойную воду, мягкий свет и меньше лодок на первых остановках.\n\nОператоры ограничивают такие выходы примерно 18–24 гостями; точный лимит и время выезда подтверждаются при бронировании. Трансфер будет очень ранним.",
+    "seoTitle": "Пхи-Пхи на рассвете с Пхукета | NightDestiny",
+    "metaDescription": "Ранний спидбот малой группой на Пхи-Пхи: меньше лодок на первых точках, мест немного, цена с человека.",
+    "important": [
+      "Сбор нацпарка Пхи-Пхи обычно оплачивается за каждого гостя (на момент исследования 400 бат взрослый, 200 бат ребёнок).",
+      "Бухта Майя ежегодно закрывается на восстановление, обычно с 1 августа по 30 сентября; купаться в ней запрещено.",
+      "С ноября по апрель море обычно спокойнее; с мая по октябрь часть выходов переносят или отменяют."
+    ],
+    "itinerary": [
+      "Очень ранний трансфер",
+      "Майя Бэй до наплыва туристов",
+      "Лагуна Пиле и снорклинг",
+      "Обед и остров Бамбу",
+      "Возвращение"
+    ],
+    "priceNote": "Для группы примерно до 24 человек. Более камерные туры «всё включено» заметно дороже.",
+    "meetingPoint": "",
+    "mainImageAlt": "Скалы вокруг бухты сквозь прибрежные растения"
+  }
+}

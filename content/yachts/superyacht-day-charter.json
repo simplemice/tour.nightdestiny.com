@@ -1,0 +1,65 @@
+{
+  "uid": "NDY-009",
+  "name": "Superyacht Day Charter in Phuket",
+  "slug": "superyacht-day-charter",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 12,
+  "category": "Motor yacht",
+  "tripType": "private",
+  "durationTypes": [
+    "full-day"
+  ],
+  "mainImage": "/assets/images/photos/partner-bluevoyagethailand-002.jpg",
+  "mainImageAlt": "Large motor yacht under way",
+  "gallery": [],
+  "shortDescription": "The largest yachts available around Phuket, for a private celebration, corporate day or special occasion.",
+  "description": "Superyacht charters are arranged individually. Availability is limited, the route depends on the yacht's home marina and draught, and fuel, catering and port costs may be quoted separately.\n\nSend the date, number of guests and the purpose of the day well in advance, especially for the December to February peak.",
+  "duration": "",
+  "destinations": [
+    "phang-nga-bay",
+    "phi-phi-islands"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "The boat is offered for your date from a partner fleet; you see its photos, specification and terms before you confirm.",
+    "Seas are usually calmer from November to April; in May to October some departures change or are cancelled.",
+    "National park fees may apply depending on the route; the quote states whether they are included."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 385000,
+  "pricingType": "per-day",
+  "currency": "THB",
+  "priceNote": "About 100 ft, full day; high and peak season higher.",
+  "priceStatus": "average",
+  "seoTitle": "Superyacht Charter Phuket | NightDestiny",
+  "metaDescription": "Superyacht day charter in Phuket for celebrations and corporate days. Arranged individually; send your date and guest number.",
+  "illustrativePhotos": true,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://www.henleyvoyages.com/fleet/superyachts/ (day charters start around 130,000 THB) Average price (2026-12-14) from: https://www.yacht-rental-phuket.com/super-yachts/ (375,000–450,000); https://bluevoyagethailand.com/en/superyacht/ (390,000 / 440,000 / 520,000)",
+  "ru": {
+    "name": "Суперяхта на день на Пхукете",
+    "shortDescription": "Самые большие яхты Пхукета для частного праздника, корпоративного дня или особого случая.",
+    "description": "Суперяхты бронируются индивидуально. Свободных дат мало, маршрут зависит от порта яхты и её осадки, а топливо, питание и портовые расходы могут считаться отдельно.\n\nНапишите дату, число гостей и повод заранее, особенно на пиковые декабрь — февраль.",
+    "seoTitle": "Аренда суперяхты на Пхукете | NightDestiny",
+    "metaDescription": "Суперяхта на день на Пхукете для праздников и корпоративов. Организуется индивидуально: напишите дату и число гостей.",
+    "important": [
+      "Лодку на вашу дату подбираем у партнёров; фото, характеристики и условия вы увидите до подтверждения.",
+      "С ноября по апрель море обычно спокойнее; с мая по октябрь часть выходов переносят или отменяют.",
+      "В зависимости от маршрута возможен сбор нацпарка; в расчёте указано, включён ли он."
+    ],
+    "itinerary": [],
+    "priceNote": "Около 100 футов, целый день; в высокий и пиковый сезон дороже.",
+    "meetingPoint": "",
+    "mainImageAlt": "Большая моторная яхта на ходу"
+  }
+}

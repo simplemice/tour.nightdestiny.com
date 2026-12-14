@@ -1,0 +1,16 @@
+# Not needed to build or serve the site
+node_modules/
+dist-preview/
+.cache/
+research/
+docs/
+assets/images/_unused/
+
+# Local and editor files
+.env
+*.log
+*.bak
+__pycache__/
+.DS_Store
+.vscode/
+.idea/

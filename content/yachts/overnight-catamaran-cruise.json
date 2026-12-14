@@ -1,0 +1,82 @@
+{
+  "uid": "NDY-017",
+  "name": "Multi-Day Catamaran Cruise from Phuket",
+  "slug": "overnight-catamaran-cruise",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 23,
+  "category": "Sailing catamaran",
+  "tripType": "private",
+  "durationTypes": [
+    "multi-day"
+  ],
+  "mainImage": "/assets/images/photos/partner-tigermarinecharter-028.jpg",
+  "mainImageAlt": "Power catamaran at anchor in the evening",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/partner-tigermarinecharter-035.jpg",
+      "alt": "Power catamaran at anchor in the evening"
+    },
+    {
+      "src": "/assets/images/photos/partner-tigermarinecharter-040.jpg",
+      "alt": "Power catamaran at anchor in the evening"
+    }
+  ],
+  "shortDescription": "Two to four days aboard a crewed catamaran, linking Phang Nga Bay and the Phi Phi Islands.",
+  "description": "A multi-day cruise replaces the day-trip rush with slow mornings, empty-evening anchorages and a different island each day. Catamarans suit it well because they stay level at anchor.\n\nThe route is planned with the captain around the weather. Meals, cabins and fuel terms are set out in the quote.",
+  "duration": "",
+  "destinations": [
+    "phang-nga-bay",
+    "phi-phi-islands"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Day 1: Phuket to Phang Nga Bay",
+    "Day 2: bay islands and south towards Phi Phi",
+    "Final day: Phi Phi morning and return"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "The boat is offered for your date from a partner fleet; you see its photos, specification and terms before you confirm.",
+    "Seas are usually calmer from November to April; in May to October some departures change or are cancelled.",
+    "National park fees may apply depending on the route; the quote states whether they are included."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 270000,
+  "pricingType": "per-trip",
+  "currency": "THB",
+  "priceNote": "2 days / 1 night, up to 8 overnight guests; peak season from ฿295,000. Longer cruises cost more.",
+  "priceStatus": "indicative",
+  "seoTitle": "Multi-Day Catamaran Cruise Phuket | NightDestiny",
+  "metaDescription": "Private crewed catamaran cruise from Phuket for 2 to 4 days: Phang Nga Bay and Phi Phi. Route and price on request.",
+  "illustrativePhotos": true,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://www.sevenmarinephuket.com/fleet/oo7/ (2D1N to 4D3N overnight packages, up to 8 guests in 4 cabins) Price source (2026-12-14): https://www.sevenmarinephuket.com/fleet/oo7/ (2D1N Phang Nga 270,000 standard / 295,000 peak)",
+  "ru": {
+    "name": "Круиз на катамаране на несколько дней",
+    "shortDescription": "От двух до четырёх дней на катамаране с экипажем: залив Пханг Нга и острова Пхи-Пхи.",
+    "description": "Круиз на несколько дней заменяет спешку дневных туров неспешным утром, тихими вечерними стоянками и новым островом каждый день. Катамаран для этого удобен: он почти не качается на якоре.\n\nМаршрут составляем с капитаном по погоде. Питание, каюты и топливо прописываются в расчёте.",
+    "seoTitle": "Круиз на катамаране с Пхукета | NightDestiny",
+    "metaDescription": "Частный круиз на катамаране с экипажем из Пхукета на 2–4 дня: Пханг Нга и Пхи-Пхи. Маршрут и цена по запросу.",
+    "important": [
+      "Лодку на вашу дату подбираем у партнёров; фото, характеристики и условия вы увидите до подтверждения.",
+      "С ноября по апрель море обычно спокойнее; с мая по октябрь часть выходов переносят или отменяют.",
+      "В зависимости от маршрута возможен сбор нацпарка; в расчёте указано, включён ли он."
+    ],
+    "itinerary": [
+      "День 1: Пхукет — залив Пханг Нга",
+      "День 2: острова залива и на юг к Пхи-Пхи",
+      "Последний день: утро на Пхи-Пхи и возвращение"
+    ],
+    "priceNote": "2 дня / 1 ночь, до 8 ночующих гостей; в пик от ฿295 000. Более долгие круизы дороже.",
+    "meetingPoint": "",
+    "mainImageAlt": "Моторный катамаран на якоре вечером"
+  }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tour.nightdestiny.com/sitemap.xml

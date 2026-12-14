@@ -1,0 +1,36 @@
+{
+  "name": "Similan Islands",
+  "slug": "similan-islands",
+  "status": "published",
+  "featured": true,
+  "order": 4,
+  "shortDescription": "A seasonal national park known for granite boulders and clear water.",
+  "description": "The Similan Islands are a group in the Andaman Sea off Phang Nga province, north-west of Phuket, protected as Mu Ko Similan National Park. Huge rounded granite rocks, pale beaches and clear water make it one of the best known snorkelling areas in Thailand.\n\nFrom Phuket it is a long day: a road transfer to the pier and then the crossing.",
+  "activities": [
+    "Snorkelling",
+    "The viewpoint above the bay on Ko Similan",
+    "Time on the beach"
+  ],
+  "location": "Phang Nga province, Andaman Sea",
+  "seasonNote": "Open seasonally: 15 October 2026 to 15 May 2027 for the current season. Entry numbers are limited.",
+  "relatedYachts": [],
+  "relatedTours": [],
+  "seoTitle": "Similan Islands from Phuket: Season and Trips",
+  "metaDescription": "Similan Islands National Park: open 15 October 2026 to 15 May 2027, what to expect and trips arranged from Phuket.",
+  "ru": {
+    "name": "Симиланские острова",
+    "shortDescription": "Сезонный национальный парк, известный гранитными валунами и прозрачной водой.",
+    "description": "Симиланские острова — группа в Андаманском море у провинции Пханг Нга, к северо-западу от Пхукета, под охраной национального парка Му Ко Симилан. Огромные округлые гранитные камни, светлые пляжи и прозрачная вода сделали это место одним из самых известных для снорклинга в Таиланде.\n\nС Пхукета это долгий день: трансфер до пирса и переход по морю.",
+    "activities": [
+      "Снорклинг",
+      "Смотровая площадка над бухтой на острове Симилан",
+      "Отдых на пляже"
+    ],
+    "location": "Провинция Пханг Нга, Андаманское море",
+    "seasonNote": "Открыты сезонно: текущий сезон с 15 октября 2026 по 15 мая 2027. Число посетителей ограничено.",
+    "seoTitle": "Симиланские острова с Пхукета: сезон и поездки",
+    "metaDescription": "Национальный парк Симиланские острова: открыт с 15 октября 2026 по 15 мая 2027, чего ожидать и как мы организуем поездку с Пхукета."
+  },
+  "latitude": 8.65,
+  "longitude": 97.64
+}

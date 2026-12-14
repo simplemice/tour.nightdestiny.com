@@ -1,0 +1,77 @@
+{
+  "name": "Khai Islands Boat Trip",
+  "slug": "khai-islands-boat-trip",
+  "status": "published",
+  "featured": false,
+  "order": 5,
+  "category": "Shared island tour",
+  "mainImage": "/assets/images/photos/speedboats-off-sandy-bay.jpg",
+  "mainImageAlt": "Speedboats off a long sandy bay",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/speedboat-at-anchor.jpg",
+      "alt": "A white speedboat at anchor on calm blue water"
+    }
+  ],
+  "shortDescription": "A short trip to the small Khai islands for shallow turquoise water.",
+  "description": "The Khai islands are three small islands off Phuket’s east coast, towards the Phi Phi Islands. The crossing is short, so the trip works as a half day or as a stop on a longer route.\n\nThe islands are small and can be busy in the middle of the day. Ask us about timing.",
+  "duration": "",
+  "groupSize": "Private trip for your group, or ask about joining options",
+  "destinations": [
+    "khai-islands"
+  ],
+  "included": [],
+  "excluded": [],
+  "meetingPoint": "",
+  "pickup": "Tell us where you are staying; pickup is confirmed with your quote.",
+  "important": [
+    "The route can change with sea conditions and weather."
+  ],
+  "price": 1200,
+  "pricingType": "per-person",
+  "currency": "THB",
+  "priceNote": "Shared half day; children from about ฿1,000.",
+  "seoTitle": "Khai Islands Half-Day Boat Trip from Phuket",
+  "metaDescription": "Short boat trip from Phuket to the Khai islands: shallow turquoise water and snorkelling, as a half day or a stop on a longer route.",
+  "ru": {
+    "name": "Поездка на острова Кхай",
+    "mainImageAlt": "Катера у длинного песчаного пляжа",
+    "shortDescription": "Короткая поездка на маленькие острова Кхай с мелкой бирюзовой водой.",
+    "description": "Острова Кхай — три маленьких острова у восточного побережья Пхукета, в сторону Пхи-Пхи. Переход короткий, поэтому поездка подходит на полдня или как остановка в более длинном маршруте.\n\nОстрова небольшие, и в середине дня там бывает людно. Спросите нас о выборе времени.",
+    "important": [
+      "Маршрут может измениться из-за погоды и состояния моря."
+    ],
+    "groupSize": "Частная поездка для вашей компании; можно спросить о групповых вариантах",
+    "pickup": "Напишите, где вы живёте; трансфер подтверждается вместе с ценой.",
+    "seoTitle": "Поездка на острова Кхай с Пхукета на полдня",
+    "metaDescription": "Короткая поездка на лодке с Пхукета на острова Кхай: мелкая бирюзовая вода и снорклинг, на полдня или как остановка в маршруте.",
+    "itinerary": [
+      "Короткий переход с восточного побережья",
+      "Купание и снорклинг на островах Кай",
+      "Отдых на пляже",
+      "Возвращение"
+    ],
+    "priceNote": "Групповая поездка на полдня; дети от ฿1 000."
+  },
+  "uid": "NDY-005",
+  "tripType": "private-or-shared",
+  "durationTypes": [
+    "half-day",
+    "full-day"
+  ],
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "sourceNotes": "Published as an enquiry-only listing (price on request). Supplier not yet confirmed. Price source (2026-12-14): https://getyourtrip.asia/phuket/tour/ostrova-khai-ekskursiya/ (1,200 / 1,000)",
+  "illustrativePhotos": true,
+  "imagesVerified": true,
+  "itinerary": [
+    "Short crossing from the east coast",
+    "Swimming and snorkelling at Khai",
+    "Beach time",
+    "Return"
+  ],
+  "itineraryType": "illustrative",
+  "priceStatus": "indicative"
+}

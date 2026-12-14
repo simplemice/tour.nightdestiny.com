@@ -1,0 +1,78 @@
+{
+  "name": "Racha Islands Boat Trip",
+  "slug": "racha-islands-boat-trip",
+  "status": "published",
+  "featured": true,
+  "order": 2,
+  "category": "Private boat trip",
+  "mainImage": "/assets/images/photos/partner-royalphuketmarina-067.jpg",
+  "mainImageAlt": "Boat running past a small island",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/partner-royalphuketmarina-072.jpg",
+      "alt": "Boat running past a small island"
+    }
+  ],
+  "shortDescription": "White sand and granite rocks south of Phuket, with swimming and snorkelling.",
+  "description": "A trip to the Racha (Raya) Islands, a short crossing south of Phuket. The day is about clear water, a white sand beach and snorkelling.\n\nIt suits groups who want more time swimming and less time travelling. Send us your date and group size for boat options.",
+  "duration": "",
+  "groupSize": "Private trip for your group, or ask about joining options",
+  "destinations": [
+    "racha-islands"
+  ],
+  "included": [],
+  "excluded": [],
+  "meetingPoint": "",
+  "pickup": "Tell us where you are staying; pickup is confirmed with your quote.",
+  "important": [
+    "The route can change with sea conditions and weather."
+  ],
+  "price": 30000,
+  "pricingType": "per-boat",
+  "currency": "THB",
+  "priceNote": "Private speedboat, full day.",
+  "seoTitle": "Racha Islands Private Boat Trip from Phuket",
+  "metaDescription": "Boat trip from Phuket to Racha Yai and the Racha Islands: white sand, clear water and snorkelling. Request availability for your group.",
+  "ru": {
+    "name": "Поездка на острова Рача",
+    "mainImageAlt": "Катер проходит мимо небольшого острова",
+    "shortDescription": "Белый песок и гранитные скалы к югу от Пхукета, купание и снорклинг.",
+    "description": "Поездка на острова Рача (Райя) — короткий переход к югу от Пхукета. Это день прозрачной воды, белого пляжа и снорклинга.\n\nПодходит тем, кто хочет больше купаться и меньше быть в пути. Пришлите дату и размер группы, чтобы подобрать лодку.",
+    "important": [
+      "Маршрут может измениться из-за погоды и состояния моря."
+    ],
+    "groupSize": "Частная поездка для вашей компании; можно спросить о групповых вариантах",
+    "pickup": "Напишите, где вы живёте; трансфер подтверждается вместе с ценой.",
+    "seoTitle": "Поездка на острова Рача с Пхукета на лодке",
+    "metaDescription": "Морская поездка с Пхукета на Рача Яй и острова Рача: белый песок, прозрачная вода и снорклинг. Узнайте о свободных датах для вашей группы.",
+    "itinerary": [
+      "Выход с юга Пхукета",
+      "Рача Яй: пляж и купание",
+      "Остановка на снорклинг",
+      "По желанию Коралловый остров на обратном пути",
+      "Возвращение"
+    ],
+    "priceNote": "Частный спидбот на день."
+  },
+  "uid": "NDY-002",
+  "tripType": "private",
+  "durationTypes": [
+    "full-day"
+  ],
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "sourceNotes": "Published as an enquiry-only listing (price on request). Supplier not yet confirmed. Price source (2026-12-14): https://phuket-yacht-tour.com/en/speedboat-888/ (Racha Yai 15,000 / 17,000) Average price (2026-12-14) from: https://phuket-yacht-tour.com/en/speedboat-888/ (15,000); https://tigermarinecharter.com/limpopo-28ft-axopar-tee-top-speedboat/ (39,500); https://simbaseatrips.com/private-charters/ (34,510)",
+  "illustrativePhotos": true,
+  "imagesVerified": true,
+  "itinerary": [
+    "Departure from southern Phuket",
+    "Racha Yai: beach and swimming",
+    "Snorkelling stop",
+    "Optional Coral Island on the way back",
+    "Return"
+  ],
+  "itineraryType": "illustrative",
+  "priceStatus": "average"
+}

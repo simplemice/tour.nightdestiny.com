@@ -1,0 +1,82 @@
+{
+  "uid": "NDY-013",
+  "name": "Half-Day Yacht Charter to the Naka Islands",
+  "slug": "naka-islands-phang-nga-half-day-yacht",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 16,
+  "category": "Motor yacht",
+  "tripType": "private",
+  "durationTypes": [
+    "half-day"
+  ],
+  "mainImage": "/assets/images/photos/partner-bluevoyagethailand-000.jpg",
+  "mainImageAlt": "Motor boat anchored off a green island",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/partner-yacht-rental-phuket-010.jpg",
+      "alt": "Motor boat anchored off a green island"
+    },
+    {
+      "src": "/assets/images/photos/partner-yacht-rental-phuket-008.jpg",
+      "alt": "Motor boat anchored off a green island"
+    }
+  ],
+  "shortDescription": "A short private cruise off Phuket's east coast to the Naka islands at the edge of Phang Nga Bay.",
+  "description": "When a full day is too long, the Naka islands make a calm half-day: a sheltered crossing from the east-coast marinas, time to swim and a relaxed return.\n\nIt suits guests staying in the north and east of Phuket. The marina and landing arrangements depend on the yacht offered.",
+  "duration": "",
+  "destinations": [
+    "phang-nga-bay"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Depart from an east-coast marina",
+    "Cruise past the islands of the bay",
+    "Swimming stop off the Naka islands",
+    "Return to the marina"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "The boat is offered for your date from a partner fleet; you see its photos, specification and terms before you confirm.",
+    "The route can change with sea conditions, tide and weather."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 36000,
+  "pricingType": "per-yacht",
+  "currency": "THB",
+  "priceNote": "Half day.",
+  "priceStatus": "average",
+  "seoTitle": "Half-Day Yacht Charter Phuket | NightDestiny",
+  "metaDescription": "Half-day private yacht charter to the Naka islands off Phuket's east coast. Sheltered water, crewed boat, price on your date.",
+  "illustrativePhotos": true,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://phuketislandcharters.com/product/sambuca-motor-yacht/ (half day Naka islands 40,000 THB; 1-12 guests, +1,000 per extra) Average price (2026-12-14) from: https://phuketislandcharters.com/product/sambuca-motor-yacht/ (40,000); https://www.yacht-rental-phuket.com/yachts/ (33,900); https://bluevoyagethailand.com/en/our-yacht/ (34,500)",
+  "ru": {
+    "name": "Полдня на яхте к островам Нака",
+    "shortDescription": "Короткий частный круиз у восточного побережья Пхукета к островам Нака на краю залива Пханг Нга.",
+    "description": "Когда целый день — слишком долго, острова Нака дают спокойные полдня: защищённый переход от восточных марин, купание и неспешное возвращение.\n\nУдобно тем, кто живёт на севере и востоке Пхукета. Марина и высадка зависят от предложенной яхты.",
+    "seoTitle": "Яхта на полдня на Пхукете | NightDestiny",
+    "metaDescription": "Частная яхта на полдня к островам Нака у восточного побережья Пхукета: спокойная вода, экипаж, цена на дату.",
+    "important": [
+      "Лодку на вашу дату подбираем у партнёров; фото, характеристики и условия вы увидите до подтверждения.",
+      "Маршрут может меняться из-за состояния моря, прилива и погоды."
+    ],
+    "itinerary": [
+      "Выход из марины на восточном побережье",
+      "Переход мимо островов залива",
+      "Купание у островов Нака",
+      "Возвращение в марину"
+    ],
+    "priceNote": "Полдня.",
+    "meetingPoint": "",
+    "mainImageAlt": "Катер на якоре у зелёного острова"
+  },
+  "guests": 12
+}

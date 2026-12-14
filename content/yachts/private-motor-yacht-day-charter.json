@@ -1,0 +1,86 @@
+{
+  "uid": "NDY-007",
+  "name": "Private Motor Yacht Day Charter in Phuket",
+  "slug": "private-motor-yacht-day-charter",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 10,
+  "category": "Motor yacht",
+  "tripType": "private",
+  "durationTypes": [
+    "half-day",
+    "full-day"
+  ],
+  "mainImage": "/assets/images/photos/partner-bluevoyagethailand-001.jpg",
+  "mainImageAlt": "Motor yacht cruising between islands",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/partner-yacht-rental-phuket-011.jpg",
+      "alt": "Motor yacht cruising between islands"
+    },
+    {
+      "src": "/assets/images/photos/partner-yacht-rental-phuket-012.jpg",
+      "alt": "Motor yacht cruising between islands"
+    }
+  ],
+  "shortDescription": "A motor yacht with crew for your group only, for a half or full day around the islands south of Phuket.",
+  "description": "A private day on a motor yacht for couples, friends or a small family. You have the deck to yourselves and choose the pace: a short run to Coral Island, or a longer day that takes in the Racha Islands.\n\nMotor yachts differ a lot in size, age and comfort. Tell us your date, group and budget and we propose boats that are actually available, with their real photos and what is included.",
+  "duration": "",
+  "destinations": [
+    "coral-island",
+    "racha-islands"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Board at the pier agreed for your charter",
+    "Cruise to Coral Island for swimming",
+    "Lunch on board or ashore, as arranged",
+    "Second stop or slow cruise back"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "The boat is offered for your date from a partner fleet; you see its photos, specification and terms before you confirm.",
+    "Seas are usually calmer from November to April; in May to October some departures change or are cancelled.",
+    "National park fees may apply depending on the route; the quote states whether they are included."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 39000,
+  "pricingType": "per-yacht",
+  "currency": "THB",
+  "priceNote": "Smaller motor yacht, about 8–10 guests, full day.",
+  "priceStatus": "average",
+  "seoTitle": "Private Motor Yacht Charter Phuket | NightDestiny",
+  "metaDescription": "Charter a private motor yacht in Phuket for a half or full day. Coral and Racha islands, crewed boat, price confirmed for your date.",
+  "illustrativePhotos": true,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://www.henleyvoyages.com/fleet/motor-yachts/ (from 22,000 THB/charter, 32 ft, up to 8 guests) Average price (2026-12-14) from: https://royalphuketmarina.com/private-yacht-charters/ (36,000 / 39,000); https://www.yacht-rental-phuket.com/yachts/ (42 ft 33,900–39,900); https://bluevoyagethailand.com/en/our-yacht/na-o/ (half day 49,000)",
+  "ru": {
+    "name": "Частная моторная яхта на день на Пхукете",
+    "shortDescription": "Моторная яхта с экипажем только для вашей компании на полдня или целый день у островов к югу от Пхукета.",
+    "description": "Частный день на моторной яхте для пары, друзей или небольшой семьи. Палуба только ваша, темп выбираете вы: короткий переход на Коралловый остров или длинный день с островами Рача.\n\nМоторные яхты сильно различаются по размеру, возрасту и комфорту. Напишите дату, состав и бюджет, и мы предложим реально свободные лодки с их настоящими фото и списком того, что входит.",
+    "seoTitle": "Аренда моторной яхты на Пхукете | NightDestiny",
+    "metaDescription": "Частная моторная яхта на Пхукете на полдня или день: острова Корал и Рача, экипаж, цена подтверждается на вашу дату.",
+    "important": [
+      "Лодку на вашу дату подбираем у партнёров; фото, характеристики и условия вы увидите до подтверждения.",
+      "С ноября по апрель море обычно спокойнее; с мая по октябрь часть выходов переносят или отменяют.",
+      "В зависимости от маршрута возможен сбор нацпарка; в расчёте указано, включён ли он."
+    ],
+    "itinerary": [
+      "Посадка на причале, согласованном для вашей аренды",
+      "Переход на Коралловый остров и купание",
+      "Обед на борту или на берегу по договорённости",
+      "Вторая остановка или неспешный путь обратно"
+    ],
+    "priceNote": "Небольшая моторная яхта, около 8–10 гостей, целый день.",
+    "meetingPoint": "",
+    "mainImageAlt": "Моторная яхта между островами"
+  },
+  "guests": 8
+}

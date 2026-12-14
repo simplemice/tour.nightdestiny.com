@@ -1,0 +1,81 @@
+{
+  "uid": "NDY-026",
+  "name": "Sea Canoeing in the Phang Nga Hongs",
+  "slug": "phang-nga-sea-canoeing",
+  "status": "pending_verification",
+  "featured": false,
+  "order": 52,
+  "category": "Premium excursion",
+  "tripType": "shared",
+  "durationTypes": [
+    "full-day"
+  ],
+  "mainImage": "/assets/images/photos/phang-nga-pier-karsts.jpg",
+  "mainImageAlt": "A small pier facing the limestone islands of Phang Nga Bay",
+  "gallery": [
+    {
+      "src": "/assets/images/photos/phang-nga-bay-longtail.jpg",
+      "alt": "A longtail boat passing limestone islands in Phang Nga Bay"
+    }
+  ],
+  "shortDescription": "Guides paddle you through low sea caves into hidden lagoons inside the limestone islands.",
+  "description": "A hong is a lagoon hidden inside an island, reached through a cave when the tide allows. You sit in an inflatable canoe while a guide paddles and reads the water.\n\nAccess depends on the tide, so caves and timing change from day to day. No paddling experience is needed.",
+  "duration": "",
+  "destinations": [
+    "phang-nga-bay"
+  ],
+  "itineraryType": "illustrative",
+  "itinerary": [
+    "Transfer to the pier",
+    "Cruise into Phang Nga Bay",
+    "Canoe through caves into a hong",
+    "Lunch on board",
+    "Return"
+  ],
+  "included": [],
+  "excluded": [],
+  "important": [
+    "National park fee for Ao Phang Nga is usually paid per guest (300 THB adult, 150 THB child at the time of research).",
+    "Caves open and close with the tide; some stops may be swapped.",
+    "The route can change with sea conditions, tide and weather."
+  ],
+  "meetingPoint": "",
+  "returnInfo": "",
+  "pickup": "",
+  "price": 1645,
+  "pricingType": "per-person",
+  "currency": "THB",
+  "priceNote": "Big-boat version including canoeing; park fee extra. Speedboat versions cost more.",
+  "priceStatus": "indicative",
+  "seoTitle": "Sea Canoe Tour Phang Nga Bay | NightDestiny",
+  "metaDescription": "Sea canoeing in Phang Nga Bay from Phuket: caves and hidden hong lagoons with a paddling guide. Price per person.",
+  "illustrativePhotos": false,
+  "supplierDependent": true,
+  "supplierVerified": false,
+  "priceVerified": false,
+  "itineraryVerified": false,
+  "imagesVerified": true,
+  "sourceNotes": "Researched 2026-12-14. Not confirmed with any NightDestiny supplier. Before publishing: confirm supplier and vessel, price, season, inclusions, park fees, pier and programme. Sources: https://bookphukettours.com/phuket-kayaking-sea-canoe/ (1,645 THB big boat with canoeing; park fee 300/150)",
+  "ru": {
+    "name": "Морские каноэ в лагунах Пханг Нга",
+    "shortDescription": "Гиды проведут на каноэ через низкие пещеры в скрытые лагуны внутри известняковых островов.",
+    "description": "Хонг — это лагуна внутри острова, куда можно попасть через пещеру, когда позволяет прилив. Вы сидите в надувном каноэ, а гид гребёт и следит за водой.\n\nДоступ зависит от прилива, поэтому пещеры и время каждый день разные. Опыт гребли не нужен.",
+    "seoTitle": "Каноэ в заливе Пханг Нга | NightDestiny",
+    "metaDescription": "Морские каноэ в заливе Пханг Нга с Пхукета: пещеры и скрытые лагуны с гидом-гребцом. Цена с человека.",
+    "important": [
+      "Сбор нацпарка Ао Пханг Нга обычно оплачивается за каждого гостя (на момент исследования 300 бат взрослый, 150 бат ребёнок).",
+      "Пещеры открываются и закрываются с приливом, остановки могут меняться.",
+      "Маршрут может меняться из-за состояния моря, прилива и погоды."
+    ],
+    "itinerary": [
+      "Трансфер на причал",
+      "Переход в залив",
+      "На каноэ через пещеры в хонг",
+      "Обед на борту",
+      "Возвращение"
+    ],
+    "priceNote": "Вариант на большом судне с каноэ; сбор нацпарка отдельно. На спидботе дороже.",
+    "meetingPoint": "",
+    "mainImageAlt": "Небольшой причал с видом на острова залива Пханг Нга"
+  }
+}
